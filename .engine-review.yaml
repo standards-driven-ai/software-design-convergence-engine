@@ -21,7 +21,7 @@ surfaces:
     - .opencode/**
     - .gitignore
     - .python-version
-  guidance: [README.md, CLAUDE.md, guidelines/**, .claude/**, .agent-definitions/**]
+  guidance: [README.md, CLAUDE.md, guidelines/**, patterns/**, .claude/**, .agent-definitions/**]
 
 # The kernel's selection for its own repository, as a starting point; select what applies here.
 guardrails:
@@ -38,6 +38,8 @@ guardrails:
   intake-completeness: [all]
   hidden-choice: [all]
   external-claims: [all]
+  standard-form: [guidance]
+# This engine's design checks (guardrails/design-*.md) are selected once technical designs have a surface: backlog:select-the-design-check-guardrails.
 
 # person: a member signs each Change before it merges, so guardrail:hidden-choice is held; none: nobody must, and it gates.
 # A .engine-review.yaml in a subdirectory may set it for that subtree; each file takes its own setting, and a Change needs a signature only for the files whose setting requires one.

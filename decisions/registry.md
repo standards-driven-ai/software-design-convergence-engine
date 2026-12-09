@@ -23,3 +23,4 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-04-complete-typed-steps-expanded-by-design` | Working principle: a design lists every step that carries behaviour as a typed line, expanded by type definitions |
 | `decision:2026-12-05-a-package-used-in-several-places-is-wrapped-in-our-own-function` | A design wraps a third-party package used in several places in one function of our own that states our intent |
 | `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed` | How a product's stack is selected, recorded and reviewed |
+| `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns` | Design's checks are guardrails, and the stack-selection method's steps and records are patterns |

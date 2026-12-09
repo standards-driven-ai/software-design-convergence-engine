@@ -30,7 +30,7 @@ A citation that does not resolve cannot be checked by lint or by a reviewer, and
 
 - **Defined target:** `task module` selects and pins http-apis, events-and-messaging, design-principles and technology-facets at released versions; every citation of their records then resolves, and the reviewers check each against the pinned text.
 - **Known gap meanwhile:** the citations stand as reference objects naming each record's UUID and title, unresolved; a reviewer reads them from the standards repository by hand.
-- **Blocker:** none of the four modules has a release this engine can pin yet; the design-principles module's validation principle is in a pull request to the standards repository not yet merged.
+- **Blocker:** the standards repository has no release tag this engine can pin (searched: its remote tags and GitHub releases, 2026-12-09), and the four modules are in a pull request not yet merged (standards-driven-ai, "Add the HTTP, events, DynamoDB, Lambda and technology-facets modules", https://github.com/standards-driven-ai/convergence-engine-standards/pull/7, open when read 2026-12-09).
 - `backlog:condition-sections-become-conditional-parts` waits on this item for the technology-facets module.
 
 ## Intended Shape

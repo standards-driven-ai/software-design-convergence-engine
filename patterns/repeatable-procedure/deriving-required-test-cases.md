@@ -53,7 +53,7 @@ A library's endpoint that places a hold, whose handler calls a validation unit a
 2. The route is a POST, so the endpoint takes the `mutating` variant; the facet `datastore-dynamodb` is in force for a table of several item types, so the write also takes the cases of the persistence adapter's section for that facet.
 3. The write is conditional, so concurrency attaches to it and to the route; the route's clients are documented as retrying, so idempotency attaches to the route.
 4. The route has no authentication, so the endpoint takes every base case except the two held in its facet section for a gateway authorizer, the `mutating` cases that apply (no value of a hold must be unique, so not the unique-value case) and the cases of both extensions that apply; the write takes every base case, both cases of the persistence adapter's `datastore-dynamodb` section and every concurrency case; the negatives the validation rules require for each request field; and one case for each criterion the handler carries.
-5. `persistence-adapter#store-enforces-write-condition` for the write, which needs a real store, goes to the integration concern for holds; everything else goes into the endpoint's unit test specification, each case citing its case identifiers.
+5. `persistence-adapter#fails-condition-violating-write-against-store` for the write, which needs a real store, goes to the integration concern for holds; everything else goes into the endpoint's unit test specification, each case citing its case identifiers.
 
 ## Conformance Question
 

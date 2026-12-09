@@ -12,5 +12,5 @@ The origin of a write, which decides the guard against concurrent writers a desi
 
 | Value | Meaning |
 | --- | --- |
-| `User-initiated` | A person editing through an interface, or an API call made directly on that person's behalf |
-| `System-initiated` | A workflow, a state machine, an event consumer, a scheduler or a background job |
+| `user-initiated` | A person editing through an interface, or an API call made directly on that person's behalf |
+| `system-initiated` | A workflow, a state machine, an event consumer, a scheduler or a background job |

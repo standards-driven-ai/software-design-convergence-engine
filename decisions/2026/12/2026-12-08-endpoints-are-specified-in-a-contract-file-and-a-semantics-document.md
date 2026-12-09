@@ -20,7 +20,7 @@ A design specifies each group of resources in two artifacts, each the one home o
 
 ## Rationale
 
-The split follows who reads each fact and how. A client, a generator of client code and a contract test read the wire contract, and need it machine-readable and complete on its own; a person or an agent implementing or reviewing the endpoint needs its meaning, storage and effects, for which, in this engine's assessment, an API description format has no structured place. Giving each fact one home is the repository's rule for every fact (reference, don't restate), and the identifier shared between an operation and its entry joins the two without copying either.
+The split follows who reads each fact and how. A client, a generator of client code and a contract test read the wire contract, and need it machine-readable and complete on its own; a person or an agent implementing or reviewing the endpoint needs its meaning, storage and effects, which this engine keeps out of the wire contract so the contract stays what clients read. Giving each fact one home is the repository's rule for every fact (reference, don't restate), and the identifier shared between an operation and its entry joins the two without copying either.
 
 A fixed order of sections and of parts within an entry is what lets anyone read any service's endpoints without reorienting, and lets a reviewer see at a glance which part is missing. Allowing a first pass to mark storage `TBD` keeps the contract defined from what clients need rather than from the store's shape, and the precision test still requires every `TBD` to be settled or raised before ratification (`guideline:technical-design` § The precision test).
 

@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The cases a unit adds to its case set when it has this property, attached by step 3 of `pattern:deriving-required-test-cases`. An event consumer already holds idempotency in its base cases (`pattern:case-set-event-consumer`); this extension adds to them. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The cases a unit adds to its case set when it has this property, attached by step 3 of `pattern:deriving-required-test-cases`. An event consumer already holds idempotency in its base cases (`pattern:case-set-event-consumer`); this extension adds to them. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 

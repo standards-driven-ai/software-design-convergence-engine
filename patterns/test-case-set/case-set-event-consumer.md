@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every handler that consumes events from the bus must be given. Delivery is assumed to be at least once and out of order (`guideline:data-contracts-and-validation` § Events and messages), so idempotency is part of the base cases. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every handler that consumes events from the bus must be given. Delivery is assumed to be at least once and out of order (`guideline:data-contracts-and-validation` § Events and messages), so idempotency is part of the base cases. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 
@@ -61,14 +61,19 @@ variant: reconciliation
 required_cases:
   - event-consumer#carries-out-documented-steps
   - event-consumer#applies-duplicate-delivery-once
-  - extension-idempotency#leaves-no-marker-after-failed-effect
   - event-consumer#rejects-malformed-fields-and-unknown-schema-version
   - event-consumer#propagates-persistent-downstream-failure
   - event-consumer#does-only-documented-work
   - event-consumer#keeps-newer-local-data
   - event-consumer#creates-then-updates-documented-record
   - event-consumer#announces-applied-change-after-write
-extensions: [test-extension-idempotency]
+extensions:
+  - extension: test-extension-idempotency
+    required_cases:
+      - extension-idempotency#leaves-no-marker-after-failed-effect
+      - extension-idempotency#handles-duplicate-key-as-documented
+      - extension-idempotency#ignores-late-duplicate
+      - extension-idempotency#processes-duplicate-once
 ```
 
 ## Conformance Question

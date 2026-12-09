@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every API endpoint handler must be given: the endpoint's own logic and its handler configuration (the map from errors to status codes, its validators). The shared handler factory's formatting is tested once, in its own package. Cases that hold only where a gateway authenticates the route are in § When a Gateway Authorizer Authenticates the Route. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every API endpoint handler must be given: the endpoint's own logic and its handler configuration (the map from errors to status codes, its validators). The shared handler factory's formatting is tested once, in its own package. Cases that hold only where a gateway authenticates the route are in § When a Gateway Authorizer Authenticates the Route. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 
@@ -24,9 +24,9 @@ The route's test specification declares its authentication, and the declaration 
 
 | Declaration | When | Effect on the cases |
 | --- | --- | --- |
-| `authentication: Unauthenticated` | The route has no authentication of any kind | The specification states that visibility gates and validation negatives carry all of the route's protection |
+| `authentication: unauthenticated` | The route has no authentication of any kind | The specification states that visibility gates and validation negatives carry all of the route's protection |
 
-The value is the route's value of `registry:route-authentication`, as its semantics document gives it. Any other declaration is escalated until it is added here or in a facet section.
+The value is the route's value of `registry:route-authentication-requirements`, as its semantics document gives it. Any other declaration is escalated until it is added here or in a facet section.
 
 A status code in a case stands for the whole outcome: the typed error raised and the mapping that renders it. Tests may go through the wired handler or test the two halves apart, but both halves are covered.
 
@@ -72,7 +72,7 @@ This section holds only where the facet `api-front-door-aws-api-gateway` is in f
 
 | Declaration | When | Effect on the cases |
 | --- | --- | --- |
-| `authentication: Authenticated`, `authentication_method: gateway_authorizer` | A gateway authorizer authenticates the caller | `api-endpoint-handler#enforces-permission-grants` and `api-endpoint-handler#rejects-missing-trusted-context` apply |
+| `authentication: authenticated`, `authentication_method: gateway_authorizer` | A gateway authorizer authenticates the caller | `api-endpoint-handler#enforces-permission-grants` and `api-endpoint-handler#rejects-missing-trusted-context` apply |
 
 | Identifier | UUID | Case |
 | --- | --- | --- |
@@ -88,7 +88,7 @@ A library's route that renews a loan, with no authentication:
 ```yaml
 unit: renew-loan
 case_set: case-set-api-endpoint-handler
-authentication: Unauthenticated
+authentication: unauthenticated
 variant: mutating
 required_cases:
   - api-endpoint-handler#returns-documented-success
@@ -104,7 +104,7 @@ required_cases:
 extensions: [test-extension-concurrency, test-extension-idempotency]
 ```
 
-The same route behind a gateway authorizer declares `authentication: Authenticated` and `authentication_method: gateway_authorizer`, and adds `api-endpoint-handler#enforces-permission-grants` and `api-endpoint-handler#rejects-missing-trusted-context`.
+The same route behind a gateway authorizer declares `authentication: authenticated` and `authentication_method: gateway_authorizer`, and adds `api-endpoint-handler#enforces-permission-grants` and `api-endpoint-handler#rejects-missing-trusted-context`.
 
 ## Conformance Question
 

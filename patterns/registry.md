@@ -22,3 +22,4 @@ This engine's patterns: the shapes a session applies when it writes something an
 | `pattern:case-set-event-publisher` | Case Set: Event Publisher |
 | `pattern:test-extension-concurrency` | Test Extension: Concurrency |
 | `pattern:test-extension-idempotency` | Test Extension: Idempotency |
+| `pattern:test-case-identifiers` | Test Case Identifiers |

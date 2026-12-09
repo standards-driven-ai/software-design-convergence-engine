@@ -16,7 +16,7 @@ How a design specifies its tests, part 12 of `pattern:technical-design-parts`: w
 ## Cases Are Derived Once and Consumed As Written
 
 - Test cases are derived at design time and committed as specifications. Implementers take them one for one, name each test from its case's id (`guideline:technical-design` § Test cases, item 4), and never add, drop or reinterpret a case.
-- A case an implementer finds missing comes back to Design as a gap (`guideline:technical-design` § Test cases, item 7). A case an implementer thinks wrong is raised too, and the specification is corrected before the tests are. No case is skipped without saying so.
+- A case an implementer finds missing comes back to Design as a gap where it fits the level at which Design specifies cases (`guideline:technical-design` § Test cases, item 7). A case an implementer thinks wrong is raised too, and the specification is corrected before the tests are. No case is skipped without saying so.
 - Identifiers are permanent: a specification's `UT-` or `IT-` case is never renumbered, and a removed case leaves a gap.
 
 ## Two Kinds of Specification

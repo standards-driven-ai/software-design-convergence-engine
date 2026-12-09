@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every `composed` unit (`registry:function-layers`) whose responsibility is coordinating other units must be given: it holds no policy and does no I/O except through its delegates. A unit that both orchestrates and computes holds two responsibilities and is escalated. Tests stub the direct delegates only. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every `composed` unit (`registry:function-layers`) whose responsibility is coordinating other units must be given: it holds no policy and does no I/O except through its delegates. A unit that both orchestrates and computes holds two responsibilities and is escalated. Tests stub the direct delegates only. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 
@@ -24,7 +24,7 @@ The test cases every `composed` unit (`registry:function-layers`) whose responsi
 | --- | --- | --- |
 | `orchestration-function#stops-and-propagates-on-delegate-failure` | `0a37555c-be8f-4774-b3c8-6a28cf455a91` | When an early delegate fails, later delegates are not called, and the failure propagates unchanged: its type is kept, and it is neither wrapped nor swallowed unless that is documented. Where the contract has later delegates run despite an earlier failure (validators that each report their failures, for one), the contract's arrangement is asserted instead |
 | `orchestration-function#places-delegate-results-per-contract` | `d1b2aeb8-e99c-4575-8fa7-e1b06bf228ef` | Each delegate's result appears where the contract places it, shown with sentinel results that can be told apart |
-| `orchestration-function#behaviour-parameters-change-orchestration` | `5c1339a3-79c1-4280-8160-09a02230dc47` | For each parameter that selects behaviour (a flag, a mode, an optional callable), every documented class of combination is covered and shown to change what is orchestrated |
+| `orchestration-function#changes-orchestration-with-each-behaviour-parameter` | `5c1339a3-79c1-4280-8160-09a02230dc47` | For each parameter that selects behaviour (a flag, a mode, an optional callable), every documented class of combination is covered and shown to change what is orchestrated |
 | `orchestration-function#derives-delegate-arguments-from-inputs` | `a8277694-00eb-435f-a0a5-3f64ea105688` | Each delegate is called with arguments derived from the inputs: each input is varied on its own, and the delegate argument it feeds is asserted to change |
 | `orchestration-function#orders-delegates-only-as-contracted` | `283fedbb-9b7a-4ba4-896a-d8754d2e6de9` | Order is asserted only where it is part of the contract (validation before a write), never where it is incidental |
 
@@ -54,7 +54,7 @@ required_cases:
   - orchestration-function#places-delegate-results-per-contract
   - orchestration-function#orders-delegates-only-as-contracted
   - orchestration-function#stops-and-propagates-on-delegate-failure
-  - orchestration-function#behaviour-parameters-change-orchestration
+  - orchestration-function#changes-orchestration-with-each-behaviour-parameter
 extensions: []
 ```
 

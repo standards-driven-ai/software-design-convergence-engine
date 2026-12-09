@@ -29,7 +29,7 @@ One document per group of resources. What it relates to is named in its header a
 
 Its sections, in this order:
 
-1. A summary table: the method and path, one sentence on what it does, and its authentication, a value of `registry:route-authentication`.
+1. A summary table: the method and path, one sentence on what it does, and its authentication, a value of `registry:route-authentication-requirements`.
 2. One entry per route (below).
 3. Data flows, numbered, for any screen or feature that needs a coordinated sequence of calls (parallel calls, progressive loading, writes in several steps). Left out when one endpoint serves it.
 

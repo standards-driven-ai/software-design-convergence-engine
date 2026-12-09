@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every unit in the `atomic-pure` layer (`registry:function-layers`) must be given: a deterministic transformation with no I/O and no side effects. A unit that reads a clock, randomness, a store or a service is not pure and takes the case set for what it touches. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every unit in the `atomic-pure` layer (`registry:function-layers`) must be given: a deterministic transformation with no I/O and no side effects. A unit that reads a clock, randomness, a store or a service is not pure and takes the case set for what it touches. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 

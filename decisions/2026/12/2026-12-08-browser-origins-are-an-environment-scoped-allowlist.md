@@ -39,6 +39,7 @@ Covering the edge's own error responses is what makes the rule hold in practice.
 **Disadvantages**
 
 - The allowlist must be kept for each environment, and a forgotten origin blocks a legitimate client until it is added.
+- Where the front door cannot check an origin on the responses it generates itself and more than one origin is allowed, those responses stay unreadable to the browser (§ Consequences).
 
 ### Reflect the request's origin
 

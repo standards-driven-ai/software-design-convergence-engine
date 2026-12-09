@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every unit whose responsibility is reading or writing a store must be given: building keys, mapping attributes, condition expressions and translating the store's errors, with no policy of its own. Unit tests replace the SDK client at the adapter's edge and check every request's exact shape; integration tests repeat those operations against a real store or a local stand-in. A conditional write that protects a security invariant is tested at both levels. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every unit whose responsibility is reading or writing a store must be given: building keys, mapping attributes, condition expressions and translating the store's errors, with no policy of its own. Unit tests replace the SDK client at the adapter's edge and check every request's exact shape; integration tests repeat those operations against a real store or a local stand-in. A conditional write that protects a security invariant is tested at both levels. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `pattern:test-case-identifiers`. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 
@@ -23,7 +23,7 @@ The test cases every unit whose responsibility is reading or writing a store mus
 | Identifier | UUID | Case |
 | --- | --- | --- |
 | `persistence-adapter#writes-documented-condition-expressions` | `7a6c8e01-4f13-4997-9031-f5da328e4053` | Each documented condition expression is asserted literally, bindings to the principal included, never paraphrased |
-| `persistence-adapter#store-enforces-write-condition` | `bc0b3987-8592-4ace-81de-c7e5c492b87c` | Integration: a write that violates its condition fails against a real or local store and leaves state unchanged; the write that complies succeeds and matches the schema |
+| `persistence-adapter#fails-condition-violating-write-against-store` | `bc0b3987-8592-4ace-81de-c7e5c492b87c` | Integration: a write that violates its condition fails against a real or local store and leaves state unchanged; the write that complies succeeds and matches the schema |
 | `persistence-adapter#maps-domain-and-item-both-ways` | `8ff297f9-0326-4813-bb5a-31f73fa93972` | Mapping from the domain to the item and back is complete in both directions, and faithful to type for sets, numbers and absent values |
 | `persistence-adapter#builds-exact-keys` | `a0b6a624-39fd-4b08-ad59-03185b632666` | Partition, sort and index keys match the schema exactly, for representative identifiers and for identifiers at the boundaries |
 | `persistence-adapter#translates-store-errors-to-domain-errors` | `8b8f0491-b158-4318-83d9-d759e03e66a7` | A failed condition or a store error becomes the documented domain error; an SDK exception never leaves the adapter as it is |
@@ -65,7 +65,7 @@ required_cases:
   - persistence-adapter#writes-documented-condition-expressions
   - persistence-adapter#maps-domain-and-item-both-ways
   - persistence-adapter#translates-store-errors-to-domain-errors
-  - persistence-adapter#store-enforces-write-condition
+  - persistence-adapter#fails-condition-violating-write-against-store
 extensions: [test-extension-concurrency]
 ```
 
@@ -73,4 +73,4 @@ Where the facet `datastore-dynamodb` is in force for a table of several item typ
 
 ## Conformance Question
 
-> Does the unit's test specification hold every base case (`persistence-adapter#store-enforces-write-condition` as an integration test), the cases of the section for its datastore's facet where one exists, and each extension whose trigger the unit meets?
+> Does the unit's test specification hold every base case (`persistence-adapter#fails-condition-violating-write-against-store` as an integration test), the cases of the section for its datastore's facet where one exists, and each extension whose trigger the unit meets?

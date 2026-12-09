@@ -35,7 +35,7 @@ Until each is written, a design whose unit falls in one of these categories esca
 
 - **Defined target:** each written as a `test-case-set` pattern (`registry:pattern-types`) in the form of the case sets already held: Applies To, base cases, each with a UUID and a permanent identifier, variants with their selection rule, extensions, acceptable survivors, an example and a conformance question. Each extension states its trigger as a documented property, never one inferred from code. The derivation's step 1 and step 3 then name them, and its escalation for a case set not yet written no longer applies to them.
 - **Known gap meanwhile:** a unit in one of these categories is escalated (`pattern:deriving-required-test-cases` § When to Escalate), and its specification is not written until the escalation is answered.
-- The gateway authorizer is needed only once a product authenticates its callers; until then routes declare `authentication: Unauthenticated` (`pattern:case-set-api-endpoint-handler` § Authentication Declaration).
+- The gateway authorizer is needed only once a product authenticates its callers; until then routes declare `authentication: unauthenticated` (`pattern:case-set-api-endpoint-handler` § Authentication Declaration).
 - The decision that set up the case sets: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Intended Shape

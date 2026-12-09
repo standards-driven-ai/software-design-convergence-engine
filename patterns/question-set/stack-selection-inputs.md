@@ -15,15 +15,15 @@ related_records:
 
 ## Applies To
 
-The inputs a stack selection rests on, gathered before `pattern:layered-stack-evaluation` runs, whether it recommends a stack or judges the fit of one in hand. The selecting session reads each input where it is recorded and asks the member only for what it cannot read there. Why the method asks these inputs: `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed`; how the method is used: `guideline:stack-selection`.
+The inputs a stack selection rests on, gathered before `pattern:layered-stack-evaluation` runs, whether it recommends a stack or judges the fit of one in hand. Which of them are asked, and which read from a record, is `guideline:stack-selection` § Inputs. Why the method asks these inputs: `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed`; how the method is used: `guideline:stack-selection`.
 
 ## Shape
 
-**Who is asked:** the member who requested the selection, about one product. A session asks nothing it can read from a record.
+**Who is asked:** the member who requested the selection, about one product.
 
 **The questions,** one per input, each closed: the answer takes the form given, or the question is asked again.
 
-| Input | Question | A valid answer | Read first from |
+| Input | Question | A valid answer | Where the answer is recorded |
 | --- | --- | --- | --- |
 | Requirements | Which use cases does the product's first version hold? | The use cases, with their quality criteria and Constraints | The use cases taken in (`guideline:boundaries-and-intake`) |
 | Posture | What is the product's posture? | One posture value | The product's posture, as Software Product records it |

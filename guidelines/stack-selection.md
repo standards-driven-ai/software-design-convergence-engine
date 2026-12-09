@@ -26,7 +26,7 @@ The same steps serve a new product, a product that already has a stack, and a st
 
 ## Inputs
 
-Each input is asked as a closed question, by `pattern:stack-selection-inputs`. A missing input is put to the member, never assumed.
+Each input is read where `pattern:stack-selection-inputs` says it is recorded, and only what cannot be read there is asked, as a closed question by that pattern. A missing input is put to the member, never assumed.
 
 ## The Layered Evaluation
 

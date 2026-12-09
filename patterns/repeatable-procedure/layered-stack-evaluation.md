@@ -21,9 +21,9 @@ The one function behind every stack selection: recommending a stack for a produc
 
 1. **Take the layers of `registry:stack-layers` in the registry's order,** the group's standing choices first, since provider and client platform constrain what follows. "None" is an answer for any layer. A need no layer covers is raised on the feedback path (`pattern:undecided-choice-report`), never fitted into another layer.
 2. **For each layer, filter.** Exclude every option that fails a requirement, a target or the run-cost ceiling.
-3. **For each layer, order what is left** by the layer standard's order of preference for the product's posture, applying its closed questions, conditions and default. A standing choice of the group keeps its place unless the layer standard says another option costs materially less, by the margin that standard states.
+3. **For each layer, order what is left** by the layer standard's order of preference for the product's posture, applying its closed questions, conditions and default, with a standing choice of the group placed as `guideline:stack-selection` § The Layered Evaluation says.
    - **Recommending:** the first option in that order is the layer's choice, recorded with the rule that produced it.
-   - **Judging fit:** the layer in hand is marked *fits* when it is that choice; *misfit* when it fails a requirement, a target, the posture or the run-cost ceiling; *departure* when it differs from that choice and breaks nothing.
+   - **Judging fit:** the layer in hand is marked fits, misfit or departure against that choice (`guideline:stack-selection` § One Function, Used Two Ways).
 4. **When no option passes the filters,** stop the layer and put the outcome to the member with the cheapest relaxation of an input that would let an option pass.
 5. **When no layer standard decides,** the session chooses, records the choice under the design's design choices (`pattern:technical-design-parts` § Shape, part 22) with the alternatives weighed, and reports the gap (`pattern:undecided-choice-report`).
 6. **Test the whole stack across layers:**

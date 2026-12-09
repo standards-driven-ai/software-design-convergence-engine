@@ -12,7 +12,7 @@ concerns: [vocabulary]
 
 ## Challenge Statement
 
-A browser client served from one origin that calls an API on another needs the API's edge to grant its origin (cross-origin resource sharing). An edge generates some responses itself, before any handler runs: unauthorized, access denied, not found, integration failure and timeout, and its default 4xx and 5xx. Those responses are configured apart from the handler's, so they are easily left with no grant, which the browser shows as an opaque network failure instead of the real error, or with a grant that echoes whatever origin was sent, which with credentials lets any site read the response. No standard of this engine said which.
+A browser client served from one origin that calls an API on another needs the API's edge to grant its origin (cross-origin resource sharing). An edge generates some responses itself, before any handler runs: refusals of authentication or authorization, unknown routes, throttling, and failures or timeouts of what stands behind it. Where those responses are configured apart from the handler's, they are easily left with no grant, which the browser shows as an opaque network failure instead of the real error, or with a grant that echoes whatever origin was sent, which with credentials lets any site read the response. No standard of this engine said which.
 
 ## Decision
 
@@ -54,7 +54,7 @@ Covering the edge's own error responses is what makes the rule hold in practice.
 
 **Advantages**
 
-- The usual default of edge configuration; nothing extra to set.
+- Nothing extra to set on the edge's own responses.
 
 **Disadvantages**
 
@@ -64,6 +64,7 @@ Covering the edge's own error responses is what makes the rule hold in practice.
 
 - A design's infrastructure (`pattern:technical-design-parts` § Shape, part 10) holds the allowlist for each environment and the grant on each response the edge generates.
 - A design's test specifications hold the verification cases the guideline lists, for each environment.
+- Where the front door cannot check an origin on the responses it generates itself and the allowlist holds more than one origin, those responses carry no grant, and a browser cannot read them; this is accepted, the design states it, and the verification cases show the absent header (`guideline:browser-origin-allowlist` § When the API Front Door Is Amazon API Gateway). Errors stay readable wherever the handler answers, and on every response where the allowlist holds one origin.
 
 ## Authors and Contributors
 

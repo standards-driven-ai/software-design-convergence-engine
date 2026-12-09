@@ -22,7 +22,7 @@ Every stored record shape has one owning service, read and written by a small, k
 
 Ownership follows what changes a thing (`decision:2026-11-27-design-principles`). A record shape changes with the use cases of the service that writes it, so that service owns it; a projection changes with the use cases of the service that reads it, so the reader owns that. A shared table joins both cadences: a change to one field, made for one service, can break the processes, reports and feeds of every other service that reads it, and failures cascade across the boundary the services were meant to hold.
 
-Narrow ownership also keeps each part small enough to reason about whole. Whoever changes a service, a person or an agent, needs in view only the few use cases that touch its shapes, not every consumer of a shared schema, and that is the working context in which agents have been most reliable. The price is duplication and a replication lag of about a second, both accepted: the copies change for different reasons, so DRY of intent says they are not one thing (`decision:2026-11-27-design-principles`), and a use case that cannot accept the lag is a reason to state a synchronous call as a design choice (`pattern:technical-design-parts` § Shape, part 22), not to share a store.
+Narrow ownership also keeps each part small enough to reason about whole. Whoever changes a service, a person or an agent, needs in view only the few use cases that touch its shapes, not every consumer of a shared schema; that agents are more reliable in such a context is a hypothesis this engine has not yet tested (`backlog:test-whether-narrow-independent-parts-are-safer-for-agents`). The price is duplication and the lag of event delivery, both accepted: the copies change for different reasons, so DRY of intent says they are not one thing (`guideline:design-principles` § DRY of intent), and a use case that cannot accept the lag is a reason to state a synchronous call as a design choice (`pattern:technical-design-parts` § Shape, part 22), not to share a store.
 
 **When to revisit:** when a use case cannot accept a projection's lag and no synchronous call would serve it; when projections in a product multiply until keeping them current costs more than the coupling they avoid.
 
@@ -40,7 +40,7 @@ Narrow ownership also keeps each part small enough to reason about whole. Whoeve
 **Disadvantages**
 
 - Data is duplicated, and each projection needs a consumer and its tests.
-- Readers see values about a second late.
+- Readers of a projection see values as late as event delivery makes them.
 
 ### A shared table or schema
 

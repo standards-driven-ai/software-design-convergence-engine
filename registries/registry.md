@@ -16,3 +16,5 @@ This engine's own closed vocabularies. The kernel's (terms, standings, backlog k
 | `registry:stack-layers` | Stack Layers |
 | `registry:pattern-types` | Pattern Types |
 | `registry:integration-test-scopes` | Integration Test Scopes |
+| `registry:write-origins` | Write Origins |
+| `registry:route-authentication` | Route Authentication |

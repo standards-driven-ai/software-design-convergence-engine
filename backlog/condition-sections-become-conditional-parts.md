@@ -38,7 +38,7 @@ While these are sections of the core record, a design that has no such facet sti
 
 - **Defined target:** each section moves to `conditional-parts/{facet}/{record path}`, keyed to the same facet the technology-facets standard module defines. The core record keeps no text that assumes the facet, and the cases and statements keep their identifiers.
 - **Known gap meanwhile:** the sections stay in the core records, each opening with the facet it holds for.
-- **Blocker:** the kernel this engine pins has no conditional parts. Moving the pin comes first.
+- **Blocker:** at the kernel commit this engine pins (`9ee3324761b3ba2c1aac9cb47848f4238f87ff20`), a conditional part is named only as something a standard module may key to another (`artifact-types/registry.md`, the `requires` field; `guideline:standard-modules`); no record kind gives an engine's own records conditional parts (searched: "conditional part" across the kernel at that commit). Moving the pin comes first, and so does selecting the technology-facets module (`backlog:select-the-standard-modules-these-standards-cite`).
 
 ## Intended Shape
 

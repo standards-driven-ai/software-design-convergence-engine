@@ -69,7 +69,7 @@ The outline of a design of a single use case, a member checking whether a purcha
 9. User experience: not applicable, no interface (the use case has none)
 10. Infrastructure: one function behind an HTTP endpoint, reading one table
 11. Migration plan: not applicable, no persisted data changes
-12. Test specifications: UT-1 to UT-6 in the unit specifications, IT-1 and IT-2 in the integration specification for reading the balance, each citing AC1 to AC4 and its case-set label
+12. Test specifications: UT-1 to UT-6 in the unit specifications, IT-1 and IT-2 in the integration specification for reading the balance, each citing AC1 to AC4 and its case identifiers
 13. Deferred scope: currency conversion, target and trigger stated
 14. Open questions: none
 15. System context: the member's client and the accounts store

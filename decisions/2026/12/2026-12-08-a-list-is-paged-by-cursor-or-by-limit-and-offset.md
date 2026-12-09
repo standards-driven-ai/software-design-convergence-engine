@@ -6,6 +6,8 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-08
 concerns: [vocabulary]
+extends:
+  - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary", section: Decision}
 ---
 
 # A paged list uses cursor pagination or limit and offset, each under its own condition
@@ -16,7 +18,7 @@ concerns: [vocabulary]
 
 ## Decision
 
-Two paging styles are supported, chosen per list and stated in its contract: the two facets of the facet type `paging-style`, `paging-style-cursor` and `paging-style-limit-offset` (the technology-facets standard module's facets, under {record_kind: decision, record_uuid: df847286-65f2-4dd6-a712-08a1250dc7d0, record_title: "Technology standards keep a core that assumes no facet, and the facets they key conditional parts to are defined in one module"}). Each facet's rules sit in their own section of `guideline:data-contracts-and-validation`, headed for the facet, so each can become a conditional part keyed to it once this engine holds conditional parts (`backlog:condition-sections-become-conditional-parts`). A list that is not paged states its bound.
+Two paging styles are supported, chosen per list and stated in its contract: the two facets of the facet type `paging-style`, `paging-style-cursor` and `paging-style-limit-offset` (the technology-facets standard module's facets, under {record_kind: decision, record_uuid: df847286-65f2-4dd6-a712-08a1250dc7d0, record_title: "Technology standards keep a core that assumes no facet, and the facets they key conditional parts to are defined in one module"}). Each facet's rules sit in their own section of `guideline:data-contracts-and-validation`, headed for the facet, so each can become a conditional part keyed to it once this engine holds conditional parts (`backlog:condition-sections-become-conditional-parts`). A list that is not paged states its bound. The rule that decimals cross JSON as strings moves the same way into a section for the facet `payload-format-json`, and the core rule states only that decimals cross every boundary without loss of precision.
 
 ## Rationale
 
@@ -50,6 +52,7 @@ The two styles serve different needs. A cursor keeps pages stable while the list
 ## Consequences
 
 - A list's contract states its paging style, or its bound when it is not paged.
+- A contract whose payload format is not JSON keeps the core precision rule without inheriting a JSON-only one.
 - The pagination test extension, when written, holds cases for each paging-style facet (`backlog:case-sets-not-yet-written`).
 
 ## Authors and Contributors

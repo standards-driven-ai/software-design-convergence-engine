@@ -29,7 +29,7 @@ One document per group of resources. What it relates to is named in its header a
 
 Its sections, in this order:
 
-1. A summary table: the method and path, one sentence on what it does, and its authentication, valued `Authenticated` or `Unauthenticated`, never "public" or "required".
+1. A summary table: the method and path, one sentence on what it does, and its authentication, a value of `registry:route-authentication`.
 2. One entry per route (below).
 3. Data flows, numbered, for any screen or feature that needs a coordinated sequence of calls (parallel calls, progressive loading, writes in several steps). Left out when one endpoint serves it.
 
@@ -41,7 +41,7 @@ Each entry carries these parts in this order, leaving out only those that do not
 2. Purpose: one plain sentence.
 3. Contract: the operation in the contract file, by its identifier.
 4. Authentication: the mechanism and any permission grants it requires, enforced in the handler.
-5. The exact reads (key and key prefix) and writes (records created or updated, condition expressions, the concurrency guard of `guideline:concurrency-control-by-write-origin` and the binding to the caller included).
+5. The exact reads (key and key prefix) and writes (records created or updated, condition expressions, each write's origin from `registry:write-origins` and its concurrency guard under `guideline:concurrency-control-by-write-origin`, and the binding to the caller included).
 6. Design rationale, optional: a question in bold, then prose.
 
 The screens and components that consume a route, the item schemas behind it and the event contracts it emits are typed references of the route, never prose and never payloads, under the same rule as the document's header.

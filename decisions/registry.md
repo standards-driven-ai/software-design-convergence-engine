@@ -31,3 +31,4 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-08-validation-reports-every-failure-it-can` | Validation runs in its fixed order and reports every failure it can determine |
 | `decision:2026-12-08-paths-carry-a-version-from-the-first-release` | An HTTP path carries its version from the first release |
 | `decision:2026-12-08-a-list-is-paged-by-cursor-or-by-limit-and-offset` | A paged list uses cursor pagination or limit and offset, each under its own condition |
+| `decision:2026-12-08-a-state-conflict-answers-409-and-an-unexpected-failure-500` | A request that conflicts with the target's current state answers 409, and an unexpected failure 500 with no internal detail |

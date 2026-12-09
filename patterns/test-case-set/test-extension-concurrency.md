@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The cases a unit adds to its case set when it has this property, attached by step 3 of `pattern:deriving-required-test-cases`. The guards it tests are chosen by `guideline:concurrency-control-by-write-origin`. Each case carries a UUID and a permanent identifier (`extension-concurrency#{words}`); neither is ever reused, and a removed case leaves its identifier retired. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The cases a unit adds to its case set when it has this property, attached by step 3 of `pattern:deriving-required-test-cases`. The guards it tests are chosen by `guideline:concurrency-control-by-write-origin`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 
@@ -27,8 +27,8 @@ The unit protects shared state with conditional writes, or its documentation say
 | Identifier | UUID | Case |
 | --- | --- | --- |
 | `extension-concurrency#rejects-replaced-state` | `1fe640e4-0743-4cd2-92f6-3bfa5ddf2d34` | An attempt that cites state since replaced fails against the replacement and leaves it untouched |
-| `extension-concurrency#storage-condition-decides-race` | `ceff594d-7b9d-4018-95bc-0aa68c3d1f3f` | Two interleaved attempts on the same state: exactly one succeeds, decided by the storage condition and not by a check in the handler, shown by changing the state after the unit reads it and before its conditional write lands |
-| `extension-concurrency#loser-receives-documented-outcome` | `3f84f58d-fef3-4218-ac48-3d3a9b8f486e` | Of two interleaved attempts on the same state, the one that loses receives the documented outcome, and the state the winner wrote is unchanged: for a user-initiated update guarded by `If-Match`, `412` with `PRECONDITION_ERROR`; for a system write, the failure its own guard documents (`guideline:concurrency-control-by-write-origin`) |
+| `extension-concurrency#lets-storage-condition-decide-race` | `ceff594d-7b9d-4018-95bc-0aa68c3d1f3f` | Two interleaved attempts on the same state: exactly one succeeds, decided by the storage condition and not by a check in the handler, shown by changing the state after the unit reads it and before its conditional write lands |
+| `extension-concurrency#gives-loser-documented-outcome` | `3f84f58d-fef3-4218-ac48-3d3a9b8f486e` | Of two interleaved attempts on the same state, the one that loses receives the documented outcome, and the state the winner wrote is unchanged: for a user-initiated update guarded by `If-Match`, `412` with `PRECONDITION_ERROR`; for a system write, the failure its own guard documents (`guideline:concurrency-control-by-write-origin`) |
 
 ### How Interleavings Are Produced
 
@@ -45,8 +45,8 @@ unit: write-renewal
 extensions:
   - extension: test-extension-concurrency
     required_cases:
-      - extension-concurrency#storage-condition-decides-race
-      - extension-concurrency#loser-receives-documented-outcome
+      - extension-concurrency#lets-storage-condition-decide-race
+      - extension-concurrency#gives-loser-documented-outcome
       - extension-concurrency#rejects-replaced-state
 ```
 

@@ -11,16 +11,11 @@ related_records:
 
 # Concurrency Control by Write Origin
 
-How a design guards each write against concurrent writers, chosen by where the write comes from. Read it before designing any write to a stored resource, and any endpoint through which a person edits one. It applies two rules of `guideline:data-contracts-and-validation`, that writes are race-free by construction (§ Data) and that updates to shared resources carry `ETag` and `If-Match` (§ HTTP contracts), and adds only how a design chooses the guard for each write. The implementation side carries the same rules into code (`software-implementation-convergence-engine:guideline:data-state-and-precision` § State and Concurrency). Why: `decision:2026-12-08-concurrency-control-follows-the-origin-of-a-write`.
+How a design guards each write against concurrent writers, chosen by where the write comes from. Read it before designing any write to a stored resource, and any endpoint through which a person edits one. It applies two rules of `guideline:data-contracts-and-validation`, that writes are race-free by construction (§ Data) and that updates to shared resources carry `ETag` and `If-Match` (§ HTTP contracts), and adds only how a design chooses the guard for each write. Why: `decision:2026-12-08-concurrency-control-follows-the-origin-of-a-write`.
 
 ## Classify the Write First
 
-Every write is classified by its origin before it is designed, and the design names the class beside the write (`guideline:endpoint-specification` § A Route Entry, item 7).
-
-| Origin | Covers |
-| --- | --- |
-| User-initiated | A person editing through an interface, or an API call made directly on that person's behalf |
-| System-initiated | A workflow, a state machine, an event consumer, a scheduler or a background job |
+Every write is classified by its origin, a value of `registry:write-origins`, before it is designed, and the design names the origin beside the write (`guideline:endpoint-specification` § A Route Entry, item 5).
 
 ## User-Initiated Updates: `ETag` and `If-Match`
 
@@ -39,8 +34,8 @@ System writers never take an `If-Match` and never condition on `record_version`;
 | System write | Guard |
 | --- | --- |
 | Driven by an event | A durable idempotency marker for the consumed event |
-| By a state machine or a scheduler | A condition on the status it expects, for example `status = reserved AND reservation_expires_at = :expected_expiry` |
-| Creating a record | `attribute_not_exists` on the key |
-| Deleting under a guard | `attribute_exists`, with any state condition the deletion needs |
+| By a state machine or a scheduler | A condition on the status it expects, for example `status` is `reserved` and `reservation_expires_at` is still the expiry the writer read |
+| Creating a record | A condition that no record yet holds the key |
+| Deleting under a guard | A condition that the record exists, with any state condition the deletion needs |
 
 A failed guard is a documented outcome of the write: the event is already applied, the status has moved, the record exists or is gone. The design states what the writer does then, under the failure rules of `guideline:data-contracts-and-validation` § Validation (fail loud, never silent loss).

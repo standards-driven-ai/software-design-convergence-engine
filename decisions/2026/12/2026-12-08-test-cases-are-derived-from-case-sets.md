@@ -6,6 +6,8 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-08
 concerns: [vocabulary, documentation]
+extends:
+  - {record_kind: decision, record_uuid: 85479847-c702-4872-a8d2-634cf8d8669a, record_title: "A technical design is precise enough that independent implementers fulfil the same responsibilities, layers and call graph", section: Decision}
 ---
 
 # A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications

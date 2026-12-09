@@ -16,13 +16,13 @@ Writes are race-free by construction (`guideline:data-contracts-and-validation` 
 
 ## Decision
 
-Every write is classified by its origin, user-initiated or system-initiated, before it is designed. A shared resource a person can update keeps a stored version, `record_version`, that every write increments; a `GET` returns it as a strong `ETag`; each `PATCH`, `PUT` or `DELETE` carries it in `If-Match`; the server writes only if it is current, as one conditional write; a stale tag answers `412` and a missing one `428`, changing nothing. System writers never take `If-Match` and never condition on the version, though each increments it: each conditions on the state it depends on, an idempotency marker for an event, an expected status for a state machine or scheduler, `attribute_not_exists` for a create and `attribute_exists` for a guarded delete. The rules: `guideline:concurrency-control-by-write-origin`.
+Every write is classified by its origin, user-initiated or system-initiated, before it is designed. A shared resource a person can update keeps a stored version, `record_version`, that every write increments; a `GET` returns it as a strong `ETag`; each `PATCH`, `PUT` or `DELETE` carries it in `If-Match`; the server writes only if it is current, as one conditional write; a stale tag answers `412` and a missing one `428`, changing nothing. System writers never take `If-Match` and never condition on the version, though each increments it: each conditions on the state it depends on, an idempotency marker for an event, an expected status for a state machine or scheduler, the key's absence for a create and the record's presence for a guarded delete. The rules: `guideline:concurrency-control-by-write-origin`.
 
 ## Rationale
 
 The origin of a write decides what it depends on, so it decides the guard. A person's edit depends on the whole of what they read, which an entity tag captures; a system write depends on one known condition, which its own conditional expression captures exactly. Conditioning a system write on the person's tag would make it fail for a change it does not care about, and give it nothing to do but retry.
 
-The mechanism for edits is the one the existing rules already set: `ETag` and `If-Match`, the standard HTTP form, which clients, proxies and tools already understand and which keeps the token out of the resource's body. An entity tag must change whenever the resource's representation changes, so the stored version is incremented by every write, system writes included, without any system write conditioning on it. The consequence is deliberate: a person's edit that crosses a system change is refused with `412`, and the client shows the person the newer state to reconcile, rather than saving an edit made against a state that no longer exists. A missing `If-Match` is refused with `428`, so a client cannot skip the guard by leaving the header out.
+The mechanism for edits is the one the existing rules already set: `ETag` and `If-Match`, the standard HTTP form, which clients, proxies and tools already understand and which keeps the token out of the resource's body. A strong entity tag changes value whenever the resource's representation data changes (RFC 9110 § 8.8.1 and § 8.8.3, IETF), so the stored version is incremented by every write, system writes included, without any system write conditioning on it. The consequence is deliberate: a person's edit that crosses a system change is refused with `412`, and the client shows the person the newer state to reconcile, rather than saving an edit made against a state that no longer exists. A missing `If-Match` is refused with `428`, so a client cannot skip the guard by leaving the header out.
 
 **When to revisit:** when system writes to user-edited resources are frequent enough that people's edits are refused often; that would argue for a version counting user edits alone, carried in the body, which the existing HTTP contract rules would then need to allow.
 
@@ -64,7 +64,7 @@ The mechanism for edits is the one the existing rules already set: `ETag` and `I
 
 ## Consequences
 
-- A design names the origin and the guard beside each write (`guideline:endpoint-specification` § A Route Entry, item 7).
+- A design names the origin and the guard beside each write (`guideline:endpoint-specification` § A Route Entry, item 5).
 - The mutating endpoint case set tests a current, a stale and a missing `If-Match`, and conditional writes take the concurrency extension (`pattern:case-set-api-endpoint-handler`, `pattern:test-extension-concurrency`).
 - The http-apis standard module gives the wire form: the status codes and the error type of a refused precondition.
 

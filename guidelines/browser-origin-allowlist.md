@@ -14,14 +14,14 @@ How an API's edge decides which browser origins it admits, on every response it 
 
 ## Every Response Follows the Allowlist
 
-- Every response the edge emits, successes and every error the edge itself generates alike (unauthorized, access denied, not found, integration failure, integration timeout, the default 4xx and the default 5xx), puts in `Access-Control-Allow-Origin` nothing but an origin listed for that environment.
+- Every response the edge emits, successes and every error the edge itself generates alike (refusals of authentication or authorization, unknown routes, throttling, and failures or timeouts of what stands behind the edge), puts in `Access-Control-Allow-Origin` nothing but an origin listed for that environment.
 - When a response allows credentials (`Access-Control-Allow-Credentials: true`), it never echoes back whatever `Origin` the caller sent.
 - Where the granted origin varies from one request to the next (the allowlist holds more than one origin), the response carries `Vary: Origin`, so no cache serves one origin's grant to another.
 - Admission fails closed. A request whose `Origin` is not on the list, or that carries none, receives no CORS grant: the header is left out, never set to the caller's value or to `*`.
 
 ## Where the Allowlist Lives
 
-- The allowlist is configuration per environment, owned by the infrastructure design of the edge (`pattern:technical-design-parts` § Shape, part 10). The same boundary applies on error paths and on success paths.
+- The allowlist is configuration per environment, owned by the infrastructure design of the edge (`pattern:technical-design-parts` § Shape, part 10).
 
 ## Verification
 
@@ -34,8 +34,8 @@ For each environment, the design's test specifications hold cases that show:
 
 ## When the API Front Door Is Amazon API Gateway
 
-This section holds only where the facet `api-front-door-aws-api-gateway` is in force; it becomes a conditional part keyed to that facet once this engine holds conditional parts (`backlog:condition-sections-become-conditional-parts`).
+This section holds only where the facet `api-front-door-aws-api-gateway` is in force and the API is a REST API with a proxy integration; it becomes a conditional part keyed to that facet once this engine holds conditional parts (`backlog:condition-sections-become-conditional-parts`). An HTTP API takes a list of allowed origins in its own CORS configuration, answers preflight itself and ignores the CORS headers its integration returns (AWS, "Configure CORS for HTTP APIs in API Gateway", https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html, read 2026-12-09), so this section does not hold for one.
 
-- The responses API Gateway generates itself, before or instead of the integration, cannot check the request's origin. Where the environment's allowlist holds more than one origin, they carry no `Access-Control-Allow-Origin`, and the integration answers preflight itself (`http-apis#gateway-several-origins-no-header`, in the http-apis module's {record_kind: guideline, record_uuid: f05f62a5-8b31-4813-a8cd-54e327a17bf8, record_title: "RESTful Endpoint Structure"}, its part for this facet).
-- The consequence is accepted and stated in the design: a browser cannot read the errors API Gateway itself raises, such as an authorizer's refusal, throttling or an integration timeout, and the client shows them as a generic failure. Where the allowlist holds one origin, those responses carry it as a fixed header and stay readable.
+- The responses API Gateway generates itself (gateway responses) set a header only to a fixed value or by simple substitution of a request parameter, a context variable or a stage variable, with no conditional logic (AWS, "Gateway responses for REST APIs in API Gateway", https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-gatewayResponse-definition.html, read 2026-12-09), so they cannot check the request's origin against a list. Where the environment's allowlist holds more than one origin, they carry no `Access-Control-Allow-Origin`; the integration returns the CORS headers on its own responses and answers preflight, as a proxy integration must (AWS, "CORS for REST APIs in API Gateway" § Enabling CORS support for proxy integrations, https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-cors.html, read 2026-12-09).
+- The consequence is accepted and stated in the design (`decision:2026-12-08-browser-origins-are-an-environment-scoped-allowlist` § Consequences): a browser cannot read the errors API Gateway itself raises, among them an authorizer's refusal (`UNAUTHORIZED`, `ACCESS_DENIED`), throttling (`THROTTLED`) and an integration timeout (`INTEGRATION_TIMEOUT`) (AWS, "Gateway response types for API Gateway", https://docs.aws.amazon.com/apigateway/latest/developerguide/supported-gateway-response-types.html, read 2026-12-09), and the client shows them as a generic failure. Where the allowlist holds one origin, those responses carry it as a fixed header value (AWS, "Set up gateway response customization in OpenAPI", https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-gateway-responses-in-swagger.html, read 2026-12-09) and stay readable.
 - The verification case for an allowed origin on an error response therefore excludes API Gateway's own responses when more than one origin is allowed, and instead shows that they carry no allow-origin header.

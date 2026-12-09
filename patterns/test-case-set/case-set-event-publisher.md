@@ -14,7 +14,7 @@ related_records:
 
 ## Applies To
 
-The test cases every unit that publishes one event type to the bus, as its contract states, must be given. It does not cover consuming events, calls that expect a response, or the write that triggers the event, though the order of the publish relative to that write is tested here. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Each case carries a UUID and a permanent identifier (`event-publisher#{words}`); neither is ever reused, and a removed case leaves its identifier retired. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+The test cases every unit that publishes one event type to the bus, as its contract states, must be given. It does not cover consuming events, calls that expect a response, or the write that triggers the event, though the order of the publish relative to that write is tested here. Cited by the design's test specifications (`guideline:test-specifications`) and applied through `pattern:deriving-required-test-cases`. Case identifiers: `registry:pattern-types` (`test-case-set`). Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Shape
 

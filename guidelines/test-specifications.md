@@ -11,13 +11,13 @@ related_records:
 
 # Unit and Integration Test Specifications
 
-How a design specifies its tests, part 12 of `pattern:technical-design-parts`: which cases go to a unit specification and which to an integration specification, what each holds, how they are authored, and how they are kept current. It extends `guideline:technical-design` § Test cases, which already holds that cases are data in the design, carry an id, come from case templates crossed with the criteria and give each test its name; what follows adds only the split into unit and integration specifications, their contents, authoring and upkeep, and leaves the form of the case data to that section's trial. How the implementation writes tests from them is `software-implementation-convergence-engine:guideline:testing`. Read it when writing or changing a design element, a criterion, a case set or a validation rule. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
+How a design specifies its tests, part 12 of `pattern:technical-design-parts`: which cases go to a unit specification and which to an integration specification, what each holds, how they are authored, and how they are kept current. It extends `guideline:technical-design` § Test cases, which already holds that cases are data in the design, carry an id, come from case templates crossed with the criteria and give each test its name; what follows adds only the split into unit and integration specifications, their contents, authoring and upkeep, and leaves the form of the case data to that section's trial. Read it when writing or changing a design element, a criterion, a case set or a validation rule. Why: `decision:2026-12-08-test-cases-are-derived-from-case-sets`.
 
 ## Cases Are Derived Once and Consumed As Written
 
 - Test cases are derived at design time and committed as specifications. Implementers take them one for one, name each test from its case's id (`guideline:technical-design` § Test cases, item 4), and never add, drop or reinterpret a case.
-- An implementer who thinks a case is wrong, or that one is missing, raises it, and the specification is corrected before the tests are (`guideline:technical-design` § Test cases, item 7). No case is skipped without saying so.
-- Identifiers are permanent: a specification's `UT-` or `IT-` case is never renumbered, and a removed case leaves a gap; a case set's cases keep their UUID and word identifier for good.
+- A case an implementer finds missing comes back to Design as a gap (`guideline:technical-design` § Test cases, item 7). A case an implementer thinks wrong is raised too, and the specification is corrected before the tests are. No case is skipped without saying so.
+- Identifiers are permanent: a specification's `UT-` or `IT-` case is never renumbered, and a removed case leaves a gap.
 
 ## Two Kinds of Specification
 
@@ -43,10 +43,9 @@ One for each integration concern: a flow that can be proven only across the boun
 
 ## Authoring
 
-1. Run steps 1 to 4 of `pattern:deriving-required-test-cases`.
-2. Take every input field's rules from the design's validation rules (`pattern:technical-design-parts` § Shape, part 8); a field with no rule there is given its rules first.
-3. Split the cases that run in one process from the cases for a join. Where a join fits no existing concern, create a new concern rather than stretching one.
-4. Cross-check that every applicable case identifier, every field rule and every criterion is cited at least once across the two specifications.
+1. Give every input field with no rule in the design's validation rules (`pattern:technical-design-parts` § Shape, part 8) its rules first.
+2. Run `pattern:deriving-required-test-cases`. Where a join fits no existing integration concern, create a new concern rather than stretching one.
+3. Cross-check that every field rule and every criterion is cited at least once across the two specifications.
 
 ## Keeping Specifications Current
 

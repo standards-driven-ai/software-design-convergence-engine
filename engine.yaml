@@ -1,0 +1,13 @@
+# This engine's identity (kernel: artifact-types/registry.md § Engine Identity).
+# engine_uuid was minted by engine-scaffold and never changes; a fork mints a new one.
+engine_uuid: f48c94bf-7c21-46e0-8359-9c01eca6386a
+engine_slug: software-design
+engine_name: "Software Design"
+engine_purpose: "Designs software systems (services, clients and the platform they run on) into ratified designs that implementation builds against."
+engine_version: "0.1.0"
+# Filled when the first standards were signed (decision:2026-11-27-what-design-produces § Consequences).
+produced_result_kinds: [technical-design]
+# The jobs a standard does for this engine (decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed).
+# stack-selection-method becomes required, with a default module, once the method is released as a module (backlog:stack-selection-as-a-selectable-module).
+standards_slots:
+  - {slot_slug: stack-selection-method}

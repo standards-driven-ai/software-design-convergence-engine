@@ -26,6 +26,7 @@ The intake order (check in a fixed order, stop at the first failure, return nami
 
 ## Context to Resume
 
+- Where the import is: The import is staged, uncommitted, in this repository's worktree on branch `standards/app-standards-import` (with companion imports on branches of the same name in convergence-engine-standards and software-implementation-convergence-engine); it has no pull request yet.
 - From the maintainer's rulings of 2026-12-09 applied in `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`; deferred because the import changes this guideline and merges first.
 - The intake requirements list (items 1–6) is a shape; it may instead be deleted once the shared use-case definition is pinned, as the guideline itself says.
 - The engine-boundary statement (produces, takes in, owns, does not own) is a kernel candidate shared by every engine, not a design pattern.

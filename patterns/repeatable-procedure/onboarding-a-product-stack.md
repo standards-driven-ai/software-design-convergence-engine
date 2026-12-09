@@ -4,7 +4,7 @@ pattern_slug: onboarding-a-product-stack
 title: "Onboarding a Product's Stack"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: repeatable-procedure
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -38,7 +38,7 @@ The first time a product comes to this engine: before any of its use cases is de
 
 ```text
 Product with a stack in hand: inputs complete (two asked, recorded in parts 16 and 17).
-Fit judged: compute fits; primary store is a departure (relational store where the standard selects key-value);
+Fit judged: compute fits; operational-data is a departure (relational store where the standard selects key-value);
   recorded in part 23: reason "existing data and team knowledge", predicted consequence "higher idle cost".
 Search is a misfit (fails the 400 ms target): recorded as debt, target "hosted search", trigger "p95 search over 400 ms for a week".
 First version of the system's technical design written with part 25 filled.

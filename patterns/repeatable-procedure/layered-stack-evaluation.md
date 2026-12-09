@@ -4,7 +4,7 @@ pattern_slug: layered-stack-evaluation
 title: "Evaluating a Stack Layer by Layer"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: repeatable-procedure
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -19,13 +19,13 @@ The one function behind every stack selection: recommending a stack for a produc
 
 ## Shape
 
-1. **Take the layers of `registry:stack-layers` in the registry's order,** the group's standing choices first, since provider and client platform constrain what follows. "None" is an answer for any layer. A need no layer covers is raised on the feedback path (`pattern:undecided-choice-report`), never fitted into another layer.
+1. **Take the layers of `registry:stack-layers` in the registry's order,** the group's standing choices first, since provider and client platform constrain what follows. "None" is an answer for any layer. A need no layer covers is raised on the feedback path (`guideline:technical-design` § Who decides), never fitted into another layer.
 2. **For each layer, filter.** Exclude every option that fails a requirement, a target or the run-cost ceiling.
 3. **For each layer, order what is left** by the layer standard's order of preference for the product's posture, applying its closed questions, conditions and default, with a standing choice of the group placed as `guideline:stack-selection` § The Layered Evaluation says.
    - **Recommending:** the first option in that order is the layer's choice, recorded with the rule that produced it.
    - **Judging fit:** the layer in hand is marked fits, misfit or departure against that choice (`guideline:stack-selection` § One Function, Used Two Ways).
 4. **When no option passes the filters,** stop the layer and put the outcome to the member with the cheapest relaxation of an input that would let an option pass.
-5. **When no layer standard decides,** the session chooses, records the choice under the design's design choices (`pattern:technical-design-parts` § Shape, part 22) with the alternatives weighed, and reports the gap (`pattern:undecided-choice-report`).
+5. **When no layer standard decides,** the session chooses, records the choice under the design's design choices (`pattern:technical-design-parts` § Shape, part 22) with the alternatives weighed, and reports the gap on the feedback path (`guideline:technical-design` § Who decides).
 6. **Test the whole stack across layers:**
    1. *Budget:* the sum of every layer's cost at each stated load, and the sum of fixed minimums when idle, each within the run-cost ceiling.
    2. *Posture:* every choice is allowed by the product's posture.
@@ -42,7 +42,7 @@ Layer: compute (posture: experiment; ceiling: 5 a month idle, 40 at 50 req/min)
   Filter: always-on container excluded (idle minimum 18 > ceiling 5).
   Order (layer standard, experiment posture): function-as-a-service, then managed container.
   Choice: function-as-a-service, rule "experiment posture prefers scale-to-zero compute".
-Layer: primary store
+Layer: operational-data
   Filter: none excluded.
   Order: key-value store first.
   Choice: key-value store, rule "access patterns known and keyed".

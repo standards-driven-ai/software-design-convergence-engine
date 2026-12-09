@@ -4,7 +4,7 @@ pattern_slug: stack-review-at-selection
 title: "The Review at Selection"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: repeatable-procedure
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -15,7 +15,7 @@ related_records:
 
 ## Applies To
 
-The independent check of a proposed stack before it is put to the member, run once `pattern:layered-stack-evaluation` has produced a recommendation for a new product, a product being onboarded or a stack review. An agent that did not make the selection carries it out; the selecting session reads its answers. It reads the inputs, not the layer standard, so it does not share that standard's blind spots. Why: `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed`.
+The independent check of a proposed stack before it is put to the member, run once `pattern:layered-stack-evaluation` has produced a recommendation for a new product, a product being onboarded or a stack review. An agent that did not make the selection carries it out; the selecting session reads its answers. Why the reviewer is kept from the layer standard: `guideline:stack-selection` § The Review at Selection. Why: `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed`.
 
 ## Shape
 
@@ -31,7 +31,7 @@ The independent check of a proposed stack before it is put to the member, run on
 ## Example
 
 ```text
-Layer: primary store (hard to reverse)
+Layer: operational-data (hard to reverse)
   Meets each target? yes: 400 ms p95 search via the paired search layer.
   Meets the run-cost ceiling idle and at growth load? no: growth load 500 req/min puts the store at 70 a month against a ceiling of 60.
   Meets each written constraint? yes: data stays in the stated region.

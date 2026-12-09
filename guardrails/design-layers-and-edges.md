@@ -13,7 +13,7 @@ enforces:
 
 # Design Layers and Edges
 
-Check C4 of `guideline:design-checks`. Does every responsibility sit at one layer, does every call edge follow the layer rules without a cycle, and do managers appear only on use-case responsibilities?
+Check C4 of `guideline:design-checks`. Does the design's call graph follow the layer rules?
 
 ## Checklist
 

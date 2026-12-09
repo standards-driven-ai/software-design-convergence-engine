@@ -15,7 +15,7 @@ related_records:
 
 ## Applies To
 
-The list of choices no document decided, written by every implementation session that builds against a design, and by a design session that meets a need no standard decides, such as a stack layer no layer standard covers. It is the feedback path of `guideline:technical-design` § Who decides: the owner its home names rules on each entry, after the reports are de-duplicated. Who rules for each home, and when a ruling reaches code, stay in that guideline. Why: `decision:2026-11-27-what-design-produces`.
+The list of choices no document decided, written by every implementation session that builds against a design. It is the feedback path of `guideline:technical-design` § Who decides: the owner its home names rules on each entry, after the reports are de-duplicated. Who rules for each home, and when a ruling reaches code, stay in that guideline. Why: `decision:2026-11-27-what-design-produces`.
 
 ## Shape
 
@@ -25,8 +25,8 @@ One entry per choice:
 | --- | --- | --- |
 | Choice | The choice no document decided, as the question the session faced, naming where it arose: the design part, the responsibility's id or the file | Always |
 | Found by | `reading` or `running` | Always |
-| Effect | `blocks`: the session stopped and raised it; or `proceeds`: the session went on inline (`guideline:technical-design` § Who decides says which) | Always |
-| Done meanwhile | What the session did inline | When the effect is `proceeds` |
+| Blocks or proceeds | `blocks`: the session stopped and raised it; or `proceeds`: the session went on inline (`guideline:technical-design` § Who decides says which) | Always |
+| Done meanwhile | What the session did inline | When it proceeds |
 | Home | One home of the feedback path's table in `guideline:technical-design` § Who decides, worded as it is there | Always |
 
 An entry never holds the session's preferred answer as if it were decided.
@@ -36,11 +36,11 @@ An entry never holds the session's preferred answer as if it were decided.
 ```text
 - Choice: Does fetch-member-holds wait for the catalogue lookup or return holds without titles when it times out? (part 4; fetch-member-holds)
   Found by: reading
-  Effect: blocks
+  Blocks or proceeds: blocks
   Home: This design, or a type definition
 - Choice: What page size does the store's query return when none is given? (src/holds/store_queries.py)
   Found by: running
-  Effect: proceeds
+  Blocks or proceeds: proceeds
   Done meanwhile: passed the design's page limit of 50 explicitly
   Home: A platform fact learned by running
 ```

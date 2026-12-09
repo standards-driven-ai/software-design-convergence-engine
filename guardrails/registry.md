@@ -20,6 +20,6 @@ This engine's own guardrails, beside the kernel's, which are read at the pinned 
 | `guardrail:design-boundary-rules` | Design Boundary Rules |
 | `guardrail:design-negative-tests` | Design Negative Tests |
 | `guardrail:design-deferrals` | Design Deferrals |
-| `guardrail:design-no-invention` | No Invention in a Design |
-| `guardrail:design-vendor-independence` | Vendor Independence in a Design |
+| `guardrail:design-no-invention` | Design No Invention |
+| `guardrail:design-vendor-independence` | Design Vendor Independence |
 | `guardrail:design-precision` | Design Precision |

@@ -4,7 +4,7 @@ pattern_slug: stack-review
 title: "Running a Stack Review"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: repeatable-procedure
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -24,12 +24,12 @@ A review of a product's stack, opened by any of the events in `guideline:stack-s
 3. **For each cause marked "Yes" (a poor selection):**
    1. Write a backlog item in the home of its lesson.
    2. Add a case to the layer standard's case bank: the inputs as they were at selection and the right answer, written so it reveals nothing about the product. Until the case bank has a home of its own, the case is kept in that backlog item (`backlog:stack-recommendation-bar-after-launch`).
-4. **Answer separately whether the stack should change.** A poor selection can be right to keep and a sound one right to change.
+4. **Answer separately whether the stack should change** (`guideline:stack-selection` § The Stack Review, What it answers).
 
 ## Example
 
 ```text
-Opened by: a proposal to move the primary store from key-value to relational; inputs and owner terms unchanged.
+Opened by: a proposal to move operational-data from a key-value store to a relational one; inputs and owner terms unchanged.
 1. Departure from a recorded recommendation? No.
 2. Causes: "The layer standard's rule chose a sub-optimal option from correct inputs" (poor: yes; home: the operational-data layer standard).
 3. Backlog item written in the operational-data layer standard's repository;

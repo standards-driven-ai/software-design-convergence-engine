@@ -12,7 +12,7 @@ trigger: "The first technical design is written in this repository, or a rule-ba
 concerns: [guardrails]
 related_records:
   - {record_kind: guideline, record_uuid: b6624dfb-6539-4f3f-81c1-980891733735, record_title: "Design Checks"}
-  - {record_kind: backlog_item, record_uuid: 02d5c672-ce63-47ab-b7f4-e29d705e852b, record_title: "Turn the rule-based design checks into a tool"}
+  - {record_kind: backlog_item, record_uuid: 02d5c672-ce63-47ab-b7f4-e29d705e852b, record_title: "Carry out the rule-based design checks in code"}
 ---
 
 # Select the design-check guardrails once designs have a home and the rule-based checks have code

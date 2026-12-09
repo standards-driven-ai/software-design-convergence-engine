@@ -13,7 +13,7 @@ concerns: [documentation]
 related_records:
   - {record_kind: decision, record_uuid: 027bef80-9e39-47fd-985b-fe5b15608880, record_title: "A technical design passes its checks before it is offered for ratification"}
   - {record_kind: decision, record_uuid: 85479847-c702-4872-a8d2-634cf8d8669a, record_title: "A technical design is precise enough that independent implementers fulfil the same responsibilities, layers and call graph"}
-  - {record_kind: backlog_item, record_uuid: 02d5c672-ce63-47ab-b7f4-e29d705e852b, record_title: "Turn the rule-based design checks into a tool"}
+  - {record_kind: backlog_item, record_uuid: 02d5c672-ce63-47ab-b7f4-e29d705e852b, record_title: "Carry out the rule-based design checks in code"}
 ---
 
 # Decide which presentation formats a technical design requires

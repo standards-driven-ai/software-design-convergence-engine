@@ -26,6 +26,7 @@ The guideline names shapes it never states: "one documented error envelope", wha
 
 ## Context to Resume
 
+- Where the import is: The import is staged, uncommitted, in this repository's worktree on branch `standards/app-standards-import` (with companion imports on branches of the same name in convergence-engine-standards and software-implementation-convergence-engine); it has no pull request yet.
 - From the maintainer's rulings of 2026-12-09 applied in `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`; deferred because the import changes this guideline and merges first.
 - The staged standards import writes the shapes in shared standard modules: the http-apis standard module's error block and response envelope patterns (the error envelope, with its registries of error types, error detail codes and HTTP status codes), and the events-and-messaging standard module's event payload floor, event name cardinality and event source names patterns (the payload and the name). Design cites them rather than writing its own `error-envelope`, `domain-event-payload` or `domain-event-name`.
 - The validation order is the design-principles standard module's principle one-order-of-validation, revised by the import to report every failure it can.

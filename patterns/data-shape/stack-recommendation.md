@@ -4,7 +4,7 @@ pattern_slug: stack-recommendation
 title: "A Stack Recommendation"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: data-shape
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -35,10 +35,18 @@ Nothing in it tries to detect the member's experience.
 
 ```text
 provider            cloud provider A          standing choice (workspace provider decision)
+client-platform     none                      no interface in the use cases
+language            TypeScript                language standard: one language across the product
+framework           none                      no rendered pages; functions only
 compute             function-as-a-service     compute standard: experiment posture prefers scale-to-zero compute
-primary store       key-value store           operational-data standard: access patterns known and keyed
+operational-data    key-value store           operational-data standard: access patterns known and keyed
 search              hosted search             forced by pairing: the store cannot answer free-text search
-client platform     none                      no client in the use cases
+file-storage        none                      no files in the use cases
+email               none                      no email in the use cases
+payments            none                      no payments in the use cases
+observability       provider's own            observability standard: the provider's service at this load
+build-and-release   provider's pipeline       build-and-release standard: the provider's pipeline for a single repository
+secrets             provider's secret store   secrets standard: the provider's store
 
 Apply this stack, or walk through it?
 ```

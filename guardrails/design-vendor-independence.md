@@ -1,7 +1,7 @@
 ---
 guardrail_uuid: ee39580b-4d22-4d5b-b169-adbbe0906540
 guardrail_slug: design-vendor-independence
-title: "Vendor Independence in a Design"
+title: "Design Vendor Independence"
 record_schema_version: 1
 standing: active
 review_pass: checklist
@@ -12,7 +12,7 @@ enforces:
   - {record_kind: guideline, record_uuid: 8cb7d5e0-a5d0-4a76-a970-39c1e67c7c77, record_title: "Interfaces and Naming"}
 ---
 
-# Vendor Independence in a Design
+# Design Vendor Independence
 
 Check C10 of `guideline:design-checks`. Is every domain name, path and contract in the design free of vendor and transport identity?
 

@@ -27,6 +27,7 @@ The worked examples are shapes an implementer copies, and the layers table is pe
 
 ## Context to Resume
 
+- Where the import is: The import is staged, uncommitted, in this repository's worktree on branch `standards/app-standards-import` (with companion imports on branches of the same name in convergence-engine-standards and software-implementation-convergence-engine); it has no pull request yet.
 - From the maintainer's rulings of 2026-12-09 applied in `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`; deferred because the import changes this guideline and merges first.
 - The worked examples (validating input, batch-getting items, a referenced record exists, a field against a limit) want a `decomposition` pattern type, not yet registered; until then `interface`.
 - The entry shell and the package wrapper are shared with the implementation engine's layered-functions guideline; their home (here or a shared standard module) follows `backlog:shared-layered-function-and-testing-standards`.

@@ -27,6 +27,7 @@ Items 4, 5 and 8 are applied as stated: a test's name from its case id, the tria
 
 ## Context to Resume
 
+- Where the import is: The import is staged, uncommitted, in this repository's worktree on branch `standards/app-standards-import` (with companion imports on branches of the same name in convergence-engine-standards and software-implementation-convergence-engine); it has no pull request yet.
 - From the maintainer's rulings of 2026-12-09 applied in `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`; deferred because the import's test-specifications guideline cites items 4 and 7 of that section by number, so renumbering it before the import merges would break those citations.
 - Items 1–3 are superseded by the import's case-set patterns and its deriving-required-test-cases procedure.
 - `pattern:technical-design-parts` (changed by the import) § Shape, part 25 cites `guideline:stack-selection` § The Record a Selection Leaves, which now only points back to part 25; part 25 may cite the stack-selection patterns directly instead.

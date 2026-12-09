@@ -1,7 +1,7 @@
 ---
 guardrail_uuid: f4325b92-141d-42fa-9147-4d3b8514a647
 guardrail_slug: design-no-invention
-title: "No Invention in a Design"
+title: "Design No Invention"
 record_schema_version: 1
 standing: active
 review_pass: checklist
@@ -12,7 +12,7 @@ enforces:
   - {record_kind: guideline, record_uuid: b320b6b3-e157-4191-b609-f42edecbc854, record_title: "Technical Design"}
 ---
 
-# No Invention in a Design
+# Design No Invention
 
 Check C9 of `guideline:design-checks`. Does every requirement in the design trace to a use case, a standard or a ruling, with anything else raised as an open question?
 

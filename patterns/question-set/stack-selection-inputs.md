@@ -4,7 +4,7 @@ pattern_slug: stack-selection-inputs
 title: "The Questions for a Stack Selection's Inputs"
 record_schema_version: 1
 scope: repository
-standing: active
+standing: draft
 pattern_type: question-set
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -25,7 +25,7 @@ The inputs a stack selection rests on, gathered before `pattern:layered-stack-ev
 
 | Input | Question | A valid answer | Where the answer is recorded |
 | --- | --- | --- | --- |
-| Requirements | Which use cases does the product's first version hold? | The use cases, with their quality criteria and Constraints | The use cases taken in (`guideline:boundaries-and-intake`) |
+| Requirements | Which use cases does the product hold? | The use cases, with their quality criteria and Constraints | The use cases taken in (`guideline:boundaries-and-intake`) |
 | Posture | What is the product's posture? | One posture value | The product's posture, as Software Product records it |
 | Targets | At each stated load, what measure must the product meet, and at what target; for an experiment, what is its success measure? | Scenarios with numbers | The product's targets, recorded by Software Product beside its posture |
 | Run-cost ceiling | What may the product cost to run each month at each stated load, idle included? | An amount a month per load | As for targets |

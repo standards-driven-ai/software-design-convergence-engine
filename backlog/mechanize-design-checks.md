@@ -1,7 +1,7 @@
 ---
 backlog_item_uuid: 02d5c672-ce63-47ab-b7f4-e29d705e852b
 backlog_item_slug: mechanize-design-checks
-title: "Turn the rule-based design checks into a tool"
+title: "Carry out the rule-based design checks in code"
 record_schema_version: 1
 scope: repository
 backlog_item_status: open
@@ -16,11 +16,11 @@ related_records:
   - {record_kind: guideline, record_uuid: b6624dfb-6539-4f3f-81c1-980891733735, record_title: "Design Checks"}
 ---
 
-# Turn the rule-based design checks into a tool
+# Carry out the rule-based design checks in code
 
 ## What
 
-A `software-design-…` tool that runs the rule-based checks of `decision:2026-11-27-design-checks` (C1–C4, C7, C8) over a technical design. Category: improvement.
+Code that runs the rule-based checks of `decision:2026-11-27-design-checks` (C1–C4, C7, C8) over a technical design. Category: improvement.
 
 ## Why It Matters
 

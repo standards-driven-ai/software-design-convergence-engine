@@ -32,9 +32,8 @@ Each input is read where `pattern:stack-selection-inputs` says it is recorded, a
 
 The evaluation is `pattern:layered-stack-evaluation`: the layers of `registry:stack-layers` in order, filters, then the layer standard's order of preference, then the budget, posture and pairing tests across layers. What it rests on:
 
-- **The weighing is the layer standard's, not the session's.** A session applies the layer standard's closed questions, conditions, default and order of preference; it does not weigh the options again for one product.
+- **The weighing is the layer standard's, not the session's.** A session applies the layer standard's closed questions, conditions, default and order of preference; it does not weigh the options again for one product. Only where no layer standard decides does the session choose, and it reports the gap (`pattern:layered-stack-evaluation`, step 5).
 - **A standing choice of the group yields only by the layer standard's margin:** only where that standard says another option costs materially less, by the margin it states.
-- **No option passing is an outcome,** put to the member with the cheapest relaxation that would let an option pass.
 
 ## Cost
 
@@ -43,11 +42,11 @@ The evaluation is `pattern:layered-stack-evaluation`: the layers of `registry:st
 
 ## The Review at Selection
 
-Before a stack is put to the member, an agent that did not make the selection checks each layer `registry:stack-layers` marks hard to reverse against the inputs, not the layer standard, so the check does not share that standard's blind spots: `pattern:stack-review-at-selection`.
+Before a stack is put to the member, it passes `pattern:stack-review-at-selection`. The reviewer reads the inputs and not the layer standard, so the review does not share that standard's blind spots.
 
 ## Putting It to the Member
 
-1. **The recommendation is one line per layer and one question** (`pattern:stack-recommendation`): apply it, or walk through it.
+1. **The recommendation is one line per layer and one question** (`pattern:stack-recommendation`): apply it, or walk through it. Nothing tries to detect the member's experience.
 2. **A preference reaches as far as its holder decides.** For one product: a Constraint in its use cases, with its reason. For the group: a standing choice, or the group's own selection or override of a layer's standard. For everyone: a change to the layer's standard, by a Decision.
 3. **A choice against the recommendation is a departure.** The design records the recommendation, the choice, and the consequence the layer's standard predicts, under risks and accepted debt (part 23).
 4. **A recommendation is applied without the walk-through offer only once its layer's standard has passed its bar:** blind runs on a case bank that includes boundary cases whose answers were written by someone other than the standard's author, and the first three real products through the review at selection with no poor selection. Until then the member is always asked the question in rule 1.
@@ -75,7 +74,7 @@ A review is run by `pattern:stack-review`; the events below open one, and the ca
 
 ### What it answers
 
-The review asks first whether the member departed from a recorded recommendation, then names the causes, one or more, each by this table, with the home of its lesson:
+Each cause the review names (`pattern:stack-review`, step 2) is a row of this table, with the home of its lesson:
 
 | Cause | Was the selection poor? | Home of the lesson |
 | --- | --- | --- |

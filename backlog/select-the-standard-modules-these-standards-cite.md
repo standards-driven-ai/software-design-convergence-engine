@@ -32,6 +32,7 @@ A citation that does not resolve cannot be checked by lint or by a reviewer, and
 - **Known gap meanwhile:** the citations stand as reference objects naming each record's UUID and title, unresolved; a reviewer reads them from the standards repository by hand.
 - **Blocker:** the standards repository has no release tag this engine can pin (searched: its remote tags and GitHub releases, 2026-12-09), and the four modules are in a pull request not yet merged (standards-driven-ai, "Add the HTTP, events, DynamoDB, Lambda and technology-facets modules", https://github.com/standards-driven-ai/convergence-engine-standards/pull/7, open when read 2026-12-09).
 - `backlog:condition-sections-become-conditional-parts` waits on this item for the technology-facets module.
+- **Progress:** `selected-modules.yaml` selects the four at a full commit of the standards repository, with principles and naming-rules, which they require and which have no release tag to be taken at. The commit is the head of the standards pull request that brings their manifests to the pinned kernel's shape (https://github.com/standards-driven-ai/convergence-engine-standards/pull/8); the pin moves to the commit it merges as, and this item closes then.
 
 ## Intended Shape
 

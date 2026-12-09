@@ -23,4 +23,26 @@ guardrails:
   - versioning-semantics
   not_applicable:
   - hidden-choice
-catches: []
+catches:
+  - {by: intake-completeness, class: violation, note: "description lacked the requested-work ledger and the questions put to the ratifier"}
+  - {by: versioning-semantics, class: violation, note: "paging and test-case Decisions declared no relation to the Decisions they build on"}
+  - {by: external-claims, class: violation, note: "API Gateway statements cited only a secondhand record; now cite AWS pages, scoped to REST APIs"}
+  - {by: external-claims, class: violation, note: "uncited replication-lag figure and agent-reliability claim"}
+  - {by: external-claims, class: violation, note: "strong entity tag rule uncited; now RFC 9110"}
+  - {by: external-claims, class: violation, note: "absence claims without a cited search (conditional parts, module releases)"}
+  - {by: ratification-backing, class: violation, note: "accepted API Gateway consequence named no ruling; now in the Decision's Consequences"}
+  - {by: decision-retrospective, class: violation, note: "citations of another engine's guidelines"}
+  - {by: decision-retrospective, class: violation, note: "409/500 rule backed by no Decision; Decision added"}
+  - {by: reference-integrity, class: violation, note: "write origins and route authentication defined inline as closed vocabularies; now registries"}
+  - {by: reference-integrity, class: violation, note: "test specifications restated the derivation procedure's steps"}
+  - {by: reference-semantics, class: violation, note: "route entry cited as item 7 of a six-item list"}
+  - {by: reference-semantics, class: violation, note: "design-principles lines attributed to the Decision rather than the guideline"}
+  - {by: reference-semantics, class: violation, note: "technical-design item 7 cited for more than it says"}
+  - {by: ruling-conformance, class: violation, note: "public_route reintroduced a term the semantics document rules out"}
+  - {by: ruling-conformance, class: violation, note: "versioning rule in the Decision missing from the guideline line"}
+  - {by: standards-conformance, class: violation, note: "event consumer repeated four idempotency-extension cases under second identifiers"}
+  - {by: standards-conformance, class: violation, note: "case identifiers mixed three grammatical subjects; now a naming-format pattern"}
+  - {by: standards-conformance, class: violation, note: "test-case-set type did not describe the extensions filed under it"}
+  - {by: standards-conformance, class: violation, note: "registry values and slug broke the lowercase plural convention"}
+  - {by: standards-conformance, class: advisory, note: "DynamoDB condition functions in the store-neutral core"}
+  - {by: token-efficiency, class: advisory, note: "identifier rule repeated in every case set; now cited once"}

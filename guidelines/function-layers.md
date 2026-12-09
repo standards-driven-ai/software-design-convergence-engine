@@ -7,6 +7,7 @@ standing: active
 related_records:
   - {record_kind: decision, record_uuid: e963fbb9-7b40-4265-a7e5-bb5ee057f057, record_title: "Every design decomposes into atomic, composed and use-case functions behind a thin entry shell"}
   - {record_kind: decision, record_uuid: 47533aa4-9e48-4d40-b012-6436bb61fe68, record_title: "A design wraps a third-party package used in several places in one function of our own that states our intent"}
+  - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}
 ---
 
 # Layered Functions
@@ -55,7 +56,7 @@ Use cases map to the design through responsibilities, which the design must defi
 
 ## Examples
 
-- *Validating input.* A use-case function does not validate its input itself. A composed responsibility owns validating that input (`validate-registration-input`) and arranges atomic validators, each pure and each checking one rule: a field's presence, its format against a pattern, a cross-field or business rule. Its test specification checks that it applies the right rules, in the fixed validation order, stopping at the first failure; each atomic validator's checks its one rule.
+- *Validating input.* A use-case function does not validate its input itself. A composed responsibility owns validating that input (`validate-registration-input`) and arranges atomic validators, each pure and each checking one rule: a field's presence, its format against a pattern, a cross-field or business rule. Its test specification checks that it applies the right rules, in the fixed validation order, reporting every failure it can determine and skipping a rule that depends on one already failed (`guideline:data-contracts-and-validation` § Validation); each atomic validator's checks its one rule.
 - *Batch-getting items.* A use-case function that batch-gets items from a key-value store, such as a DynamoDB table, still does not define how. A composed responsibility owns one batch-get request and is tested for that. It composes its own parts: formatting the request (possibly shared with other requests) and an effect atomic, the client that calls the SDK. It returns the items it got together with the keys the store left unprocessed, or a cursor to the next page. Unprocessed keys are a successful partial result, not a failure. Whether to fetch more, with what back-off, or to hand the cursor to a caller that wants one page now and another later, is the caller's choice: the use-case function declares the behaviour it wants.
 
 - *A record named by another record exists.* An order names its customer by `customer_id`, and the criteria say an order may be placed only for an existing customer. The inventory holds one effect atomic, `get-item` (table, key), and one composed function, `customer-of-order-exists`, which calls `get-item` for the order, reads `customer_id` from it, calls `get-item` for the customer and returns whether one came back. There is no `check-customer-exists` atomic and no generic `check-exists` atomic: existence is the result of a fetch, and the composed function is tested for the arrangement.

@@ -20,3 +20,8 @@ This engine's guidelines: the standards a session follows to practise its discip
 | `guideline:interfaces-and-naming` | Interfaces and Naming |
 | `guideline:technical-design` | Technical Design |
 | `guideline:stack-selection` | Stack Selection |
+| `guideline:services-own-their-data` | Each Service Owns Its Data; Others Receive Projections |
+| `guideline:browser-origin-allowlist` | Browser-Origin Trust Is an Environment-Scoped Allowlist |
+| `guideline:endpoint-specification` | Endpoint Specification: Contract File and Semantics Document |
+| `guideline:concurrency-control-by-write-origin` | Concurrency Control by Write Origin |
+| `guideline:test-specifications` | Unit and Integration Test Specifications |

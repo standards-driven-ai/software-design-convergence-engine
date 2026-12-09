@@ -2,11 +2,11 @@
 pattern_uuid: d2c1b851-0c03-4db6-8856-9cb9137dff33
 pattern_slug: test-extension-concurrency
 title: "Test Extension: Concurrency"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: test-case-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

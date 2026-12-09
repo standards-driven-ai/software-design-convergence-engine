@@ -2,12 +2,13 @@
 pattern_uuid: 4cabb3f6-1b64-43b1-b187-c9cd11d2a07d
 pattern_slug: onboarding-a-product-stack
 title: "Onboarding a Product's Stack"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
+related_records:
   - {record_kind: guideline, record_uuid: c73d1e5c-dbd3-4d1c-89b9-f690d013114b, record_title: "Stack Selection"}
 ---
 

@@ -2,10 +2,11 @@
 guideline_uuid: 373a1d37-8f09-4b26-acf5-0eb4bb143cf8
 guideline_slug: test-specifications
 title: "Unit and Integration Test Specifications"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
+related_records:
   - {record_kind: guideline, record_uuid: b320b6b3-e157-4191-b609-f42edecbc854, record_title: "Technical Design"}
 ---
 

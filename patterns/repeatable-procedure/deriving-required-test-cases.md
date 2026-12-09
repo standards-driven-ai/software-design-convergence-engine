@@ -2,11 +2,11 @@
 pattern_uuid: b1273a9b-3285-481f-bb38-a63bab7d82c2
 pattern_slug: deriving-required-test-cases
 title: "Deriving a Unit's Required Test Cases"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

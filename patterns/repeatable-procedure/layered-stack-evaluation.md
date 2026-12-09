@@ -2,12 +2,13 @@
 pattern_uuid: 366b7e14-be76-4550-846b-78d7877a4d06
 pattern_slug: layered-stack-evaluation
 title: "Evaluating a Stack Layer by Layer"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: repeatable-procedure
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
+related_records:
   - {record_kind: guideline, record_uuid: c73d1e5c-dbd3-4d1c-89b9-f690d013114b, record_title: "Stack Selection"}
 ---
 

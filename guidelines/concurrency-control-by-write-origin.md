@@ -2,9 +2,9 @@
 guideline_uuid: e6d27435-2eba-4013-a92f-7f0b8967bd93
 guideline_slug: concurrency-control-by-write-origin
 title: "Concurrency Control by Write Origin"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 0fe06d77-842f-4306-bfec-0f694168b06c, record_title: "Concurrency control follows the origin of a write"}
   - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary"}
 ---

@@ -2,9 +2,9 @@
 guideline_uuid: b6624dfb-6539-4f3f-81c1-980891733735
 guideline_slug: design-checks
 title: "Design Checks"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 027bef80-9e39-47fd-985b-fe5b15608880, record_title: "A technical design passes its checks before it is offered for ratification"}
 ---
 

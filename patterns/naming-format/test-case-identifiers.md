@@ -2,7 +2,7 @@
 pattern_uuid: a2c37f16-73d4-4582-9803-9f34b559118e
 pattern_slug: test-case-identifiers
 title: "Test Case Identifiers"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: naming-format

@@ -2,9 +2,9 @@
 guideline_uuid: 8cb7d5e0-a5d0-4a76-a970-39c1e67c7c77
 guideline_slug: interfaces-and-naming
 title: "Interfaces and Naming"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 2fefa4a4-da93-4d90-91af-c91c571e8263, record_title: "Interfaces name every input, and names describe themselves"}
 ---
 

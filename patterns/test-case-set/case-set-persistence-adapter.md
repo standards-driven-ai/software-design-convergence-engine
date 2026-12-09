@@ -2,11 +2,11 @@
 pattern_uuid: 281bf284-fe9c-498a-990d-8d624647463c
 pattern_slug: case-set-persistence-adapter
 title: "Case Set: Persistence Adapter"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: test-case-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

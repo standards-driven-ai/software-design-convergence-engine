@@ -2,9 +2,9 @@
 guideline_uuid: 7dcb0fbd-51e3-4b9a-815c-fca7d2543fc4
 guideline_slug: services-own-their-data
 title: "Each Service Owns Its Data; Others Receive Projections"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: c53fc8dd-3aef-429f-bd36-1ad811bf5e92, record_title: "Each service owns its stored data, and other services receive projections of it"}
 ---
 

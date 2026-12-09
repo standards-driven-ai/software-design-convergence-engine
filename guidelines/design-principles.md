@@ -2,9 +2,9 @@
 guideline_uuid: 53089c73-9b7c-4041-a48e-213ffd09073f
 guideline_slug: design-principles
 title: "Design Principles"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: f4b89f54-64ec-4117-8323-3c816bca766c, record_title: "Designs separate responsibilities by owner, share by intent, and build only what a confirmed need requires"}
 ---
 

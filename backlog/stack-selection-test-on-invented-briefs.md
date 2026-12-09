@@ -1,7 +1,7 @@
 ---
 backlog_item_uuid: 1b59f4c9-d52f-480e-b853-be8ebf2ec552
 backlog_item_slug: stack-selection-test-on-invented-briefs
-title: "What a test of the stack-selection method on four invented briefs found"
+title: "Retest the stack-selection method once the gaps its first test found are resolved"
 record_schema_version: 1
 scope: repository
 backlog_item_status: open
@@ -23,11 +23,11 @@ related_records:
   - {record_kind: backlog_item, record_uuid: d45c9857-d25a-4ec1-89b4-be82640a583a, record_title: "Give a missing layer or a missing layer standard a home on the feedback path"}
 ---
 
-# What a test of the stack-selection method on four invented briefs found
+# Retest the stack-selection method once the gaps its first test found are resolved
 
 ## What
 
-The record of one test of the stack-selection method (`guideline:stack-selection`, `registry:stack-layers`) on four invented product briefs, with its verdict, and the index of the items its findings were written into. Each finding is in the item that would change with it; this item holds only what belongs to the test as a whole. Category: gap.
+Test the stack-selection method (`guideline:stack-selection`, `registry:stack-layers`) again, once the gaps its first test on four invented product briefs found are resolved, and on a case with a layer standard in force. § Context to Resume holds the first test's briefs, verdict and the index of the items its findings were written into, as the background for the retest; each finding is in the item that would change with it. Category: gap.
 
 ## Why It Matters
 

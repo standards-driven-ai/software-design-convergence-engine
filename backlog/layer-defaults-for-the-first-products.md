@@ -8,7 +8,7 @@ backlog_item_status: open
 categories: [gap]
 discovered_on: 2026-12-08
 discovered_by: "A Software Design session, 2026-12-08"
-trigger: "Met on 2026-12-09, when a test of the method found every layer of every selection falls to the session; otherwise the first product onboarded, or the first technical design that reaches its stack"
+trigger: "A selection finds every layer falls to the session, the first product is onboarded by judging the fit of its stack, or the first technical design for a content site or an app reaches its stack"
 concerns: [standards-packages]
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -35,7 +35,7 @@ Until a layer has a stated default, `guideline:stack-selection` leaves the choic
 - The cost rule applies to every default: a paid option is never the default over a free one unless the value it offers is stated (`guideline:stack-selection` § Cost).
 - Open: how a stack's versions follow the 14-day minimum release age.
 - The operational-data layer has its own item (`backlog:operational-data-layer-standard`).
-- **Priority raised on 2026-12-09.** A test of the method on four invented briefs (`backlog:stack-selection-test-on-invented-briefs`) found that, with no layer standard, every layer of every selection is the session's choice, so the method cannot yet produce a selection two sessions make for the same reason. This item is the lasting fix; until it lands, `backlog:interim-order-where-no-layer-standard-decides` proposes an interim order. The test also found layers the first products need that `registry:stack-layers` lacks (`backlog:needs-no-stack-layer-covers`), and terms each default's cost rests on (`backlog:stack-cost-rules-need-defined-terms`).
+- **Priority raised on 2026-12-09, when the trigger was met.** A test of the method on four invented briefs (`backlog:stack-selection-test-on-invented-briefs`) found that, with no layer standard, every layer of every selection is the session's choice, so the method cannot yet produce a selection two sessions make for the same reason. This item is the lasting fix; until it lands, `backlog:interim-order-where-no-layer-standard-decides` proposes an interim order. The test also found layers the first products need that `registry:stack-layers` lacks (`backlog:needs-no-stack-layer-covers`), and terms each default's cost rests on (`backlog:stack-cost-rules-need-defined-terms`).
 
 ## Intended Shape
 

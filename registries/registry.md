@@ -14,3 +14,5 @@ This engine's own closed vocabularies. The kernel's (terms, standings, backlog k
 | --- | --- |
 | `registry:function-layers` | Function Layers |
 | `registry:stack-layers` | Stack Layers |
+| `registry:pattern-types` | Pattern Types |
+| `registry:integration-test-scopes` | Integration Test Scopes |

@@ -6,16 +6,20 @@ record_schema_version: 1
 standing: active
 related_records:
   - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary"}
+  - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}
+  - {record_kind: decision, record_uuid: 0edd8e1e-a58d-49d6-930c-a0c1b3ee079c, record_title: "An HTTP path carries its version from the first release"}
+  - {record_kind: decision, record_uuid: 917b6201-88fd-4935-93bd-f2c84601b146, record_title: "A paged list uses cursor pagination or limit and offset, each under its own condition"}
 ---
 
 # Data, Contracts and Validation
 
-How every boundary of a design validates its input, how its data is modelled and kept, how numbers keep their precision, and how its HTTP contracts and events are shaped. Read it before designing a record, a contract, an event or a validation rule. Why: `decision:2026-11-27-data-contracts-and-validation`.
+How every boundary of a design validates its input, how its data is modelled and kept, how numbers keep their precision, and how its HTTP contracts and events are shaped. Read it before designing a record, a contract, an event or a validation rule. Why: `decision:2026-11-27-data-contracts-and-validation`, `decision:2026-12-08-validation-reports-every-failure-it-can`, `decision:2026-12-08-paths-carry-a-version-from-the-first-release` and `decision:2026-12-08-a-list-is-paged-by-cursor-or-by-limit-and-offset`.
 
 ## Validation
 
 - Validate at the boundary (handler, consumer, loader); interior code trusts validated values.
-- Fixed order, stopping at the first failure: presence → type → format → domain → cross-field → business rules.
+- Fixed order: presence → type → format → domain → cross-field → business rules.
+- Every failure it can determine is reported, in one response; validation does not stop at the first. A check that depends on an earlier one passing is skipped for that field when the earlier one fails, and a cross-field or business rule is skipped when a field it reads has failed.
 - A request field is absent when its key is missing or its value is null; any other value is present, an empty string included, and is judged by the type, format and domain rules that follow.
 - Allow-lists over deny-lists. Reject, don't coerce: contradictory input is rejected naming what was wrong; silent coercion needs a documented justification.
 - The server resolves what it already knows: routing, money, identity and legal fields come from its own records.
@@ -35,17 +39,39 @@ How every boundary of a design validates its input, how its data is modelled and
 
 ## Numeric precision
 
-Full precision internally, rounded once at an output or storage boundary with half-even rounding; never binary floating point for money or equality-sensitive figures; decimals cross JSON as strings; tolerances for measured quantities defined once as named constants.
+Full precision internally, rounded once at an output or storage boundary with half-even rounding; never binary floating point for money or equality-sensitive figures; decimals cross every boundary without loss of precision; tolerances for measured quantities defined once as named constants.
 
 ## HTTP contracts
 
 - Resource-oriented paths and verbs; ask whether the resource already exists before adding an endpoint.
 - Contract first: the API description is written before the handler.
-- Versioned in the path only on breaking changes.
-- `422` naming the field and rule for validation failures; `400` only for unparseable requests; one documented error envelope.
+- Every HTTP API path carries its major version from the first release (`/v1`); a breaking change takes the next major version (`/v2`), and an additive change takes none.
+- `409` for a request that conflicts with the target's current state, whether or not time or other work could clear the conflict, with the API's own state-refusal code where a condition of the domain refuses it; `500` for an unexpected failure, carrying no internal detail.
+- `422` for every validation failure, reported field by field, each naming the field and the rule it broke; `400` only for a request that cannot be parsed; one documented error envelope.
 - `404` instead of `403` where a resource's existence is sensitive, as in a public app.
-- Idempotency keys for retried unsafe operations; `ETag`/`If-Match` for updates to shared resources; cursor pagination; ISO-8601 times with offset.
+- Idempotency keys for retried unsafe operations; `ETag`/`If-Match` for updates to shared resources; ISO-8601 times with offset.
+- A list that is paged uses one of the two facets of the facet type `paging-style`, chosen per list and stated in its contract: `paging-style-cursor` (§ When a List Is Paged by Cursor) or `paging-style-limit-offset` (§ When a List Is Paged by Limit and Offset). A list that is not paged states its bound.
 - Authorization gated in the handler and failing closed; a new audience reuses an endpoint with an audience-aware gate until needs diverge.
+
+## When the Payload Format Is JSON
+
+This section holds only where the facet `payload-format-json` is in force for the contract.
+
+- Decimals cross JSON as strings at full precision, never as JSON numbers.
+
+## When a List Is Paged by Cursor
+
+This section holds only where the facet `paging-style-cursor` is in force for the list.
+
+- The response carries an opaque cursor to the next page, absent on the last page; the client sends it back unchanged and never builds or reads one.
+- A page's contents do not shift when items are added or removed between requests.
+
+## When a List Is Paged by Limit and Offset
+
+This section holds only where the facet `paging-style-limit-offset` is in force for the list.
+
+- The request carries a `limit` and an `offset`, each validated (non-negative, `limit` at most the list's stated maximum); the response states the values applied.
+- The list has a stable, total sort order, so the same `limit` and `offset` return the same items while the list is unchanged; the contract states what a client sees when items are added or removed between requests.
 
 ## Events and messages
 

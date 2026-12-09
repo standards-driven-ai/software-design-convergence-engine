@@ -7,6 +7,7 @@ standing: active
 related_records:
   - {record_kind: decision, record_uuid: b5fd20a5-193c-4eb4-b9c4-388072bca904, record_title: "Software Design's side of its boundaries"}
   - {record_kind: decision, record_uuid: 4f2070d7-d1b0-436f-9630-8da240928a15, record_title: "Design takes in a use case that meets its intake requirements, whoever made or supplied it"}
+  - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}
 ---
 
 # Design's Boundaries and Intake
@@ -66,7 +67,7 @@ An unpinned use case is read as conforming to `use-case` `0.1.0`.
 
 ### Intake order
 
-Intake checks run in a fixed order and stop at the first failure: presence, type, format, domain, cross-field, then business rules.
+Intake checks run in a fixed order: presence, type, format, domain, cross-field, then business rules. They report every failure they can determine, not only the first; a check that depends on an earlier one passing is skipped when the earlier one fails (`guideline:data-contracts-and-validation` § Validation).
 
 ### Reject, don't coerce
 

@@ -13,3 +13,12 @@ This engine's patterns: the shapes a session applies when it writes something an
 | Pattern | Title |
 | --- | --- |
 | `pattern:technical-design-parts` | The Parts of a Technical Design |
+| `pattern:deriving-required-test-cases` | Deriving a Unit's Required Test Cases |
+| `pattern:case-set-api-endpoint-handler` | Case Set: API Endpoint Handler |
+| `pattern:case-set-pure-function` | Case Set: Pure Function |
+| `pattern:case-set-orchestration-function` | Case Set: Orchestration Function |
+| `pattern:case-set-persistence-adapter` | Case Set: Persistence Adapter |
+| `pattern:case-set-event-consumer` | Case Set: Event Consumer |
+| `pattern:case-set-event-publisher` | Case Set: Event Publisher |
+| `pattern:test-extension-concurrency` | Test Extension: Concurrency |
+| `pattern:test-extension-idempotency` | Test Extension: Idempotency |

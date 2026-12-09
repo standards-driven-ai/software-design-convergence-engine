@@ -23,3 +23,11 @@ This engine's Decisions: rulings on how its discipline is practised. What every 
 | `decision:2026-12-04-complete-typed-steps-expanded-by-design` | Working principle: a design lists every step that carries behaviour as a typed line, expanded by type definitions |
 | `decision:2026-12-05-a-package-used-in-several-places-is-wrapped-in-our-own-function` | A design wraps a third-party package used in several places in one function of our own that states our intent |
 | `decision:2026-12-08-how-a-products-stack-is-selected-recorded-and-reviewed` | How a product's stack is selected, recorded and reviewed |
+| `decision:2026-12-08-each-service-owns-its-data` | Each service owns its stored data, and other services receive projections of it |
+| `decision:2026-12-08-browser-origins-are-an-environment-scoped-allowlist` | An API edge admits browser origins only from an allowlist per environment, on every response |
+| `decision:2026-12-08-endpoints-are-specified-in-a-contract-file-and-a-semantics-document` | A design specifies its endpoints in a contract file and a semantics document |
+| `decision:2026-12-08-concurrency-control-follows-the-origin-of-a-write` | Concurrency control follows the origin of a write |
+| `decision:2026-12-08-test-cases-are-derived-from-case-sets` | A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications |
+| `decision:2026-12-08-validation-reports-every-failure-it-can` | Validation runs in its fixed order and reports every failure it can determine |
+| `decision:2026-12-08-paths-carry-a-version-from-the-first-release` | An HTTP path carries its version from the first release |
+| `decision:2026-12-08-a-list-is-paged-by-cursor-or-by-limit-and-offset` | A paged list uses cursor pagination or limit and offset, each under its own condition |

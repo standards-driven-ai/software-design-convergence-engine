@@ -10,6 +10,7 @@ related_records:
   - {record_kind: decision, record_uuid: 85479847-c702-4872-a8d2-634cf8d8669a, record_title: "A technical design is precise enough that independent implementers fulfil the same responsibilities, layers and call graph"}
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
   - {record_kind: guideline, record_uuid: 57d55eb8-6170-4b45-94ae-a8dd24bfde3d, record_title: "Design's Boundaries and Intake"}
+  - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 
 # The Parts of a Technical Design
@@ -68,7 +69,7 @@ The outline of a design of a single use case, a member checking whether a purcha
 9. User experience: not applicable, no interface (the use case has none)
 10. Infrastructure: one function behind an HTTP endpoint, reading one table
 11. Migration plan: not applicable, no persisted data changes
-12. Test specifications: TC-1 to TC-8, each citing AC1 to AC4 and its case template slot
+12. Test specifications: UT-1 to UT-6 in the unit specifications, IT-1 and IT-2 in the integration specification for reading the balance, each citing AC1 to AC4 and its case-set label
 13. Deferred scope: currency conversion, target and trigger stated
 14. Open questions: none
 15. System context: the member's client and the accounts store

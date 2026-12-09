@@ -29,8 +29,8 @@ Nearly every bullet restates a principle or naming rule already written once in 
 
 - From the maintainer's rulings of 2026-12-09 applied in `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`.
 - The shared homes: the general principles standard module (for example build-for-confirmed-needs, defer-with-a-recorded-trigger, check-before-inventing, share-what-changes-together), the technology design-principles standard module (for example responsibility-is-the-unit-of-separation, vendor-independence, validate-once-at-the-boundary) and the general naming-rules standard module.
-- Not done now: no release of these modules exists and this engine selects none, so they cannot be cited (the kernel's `guideline:standard-modules` § Releases).
-- Keep the headings other records cite: § DRY of intent, § Vendor independence, § YAGNI with intent capture, § Explicit interfaces.
+- Not done now: this engine selects none of these modules, and a record cites only its own repository, the pinned kernel or a selected standard module (the kernel's `guideline:repository-routing` § Citing Across Repositories). No release tag exists yet to select them by (the kernel's `guideline:standard-modules` § Releases).
+- Keep the headings other records cite: § Vendor independence and § YAGNI with intent capture here, § DRY of intent in the staged import's records, § Explicit interfaces of `guideline:interfaces-and-naming`.
 
 ## Intended Shape
 

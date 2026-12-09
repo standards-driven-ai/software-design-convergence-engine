@@ -20,7 +20,7 @@ Check C11 of `guideline:design-checks`. Do two readers, given only the design an
 
 - **What is reviewed:** every technical design the change adds or changes, whole, with the standards it cites. A change that holds no technical design has nothing to review.
 - **Two independent readers,** each on a different model and neither the session that drafted the design, each derive from the design and the standards it cites, alone: the responsibility inventory with each responsibility's id, its layer and its call edges.
-- **The session compares** the two derivations with each other and with the design's inventory (`pattern:technical-design-parts` § Shape, part 3). The derivations match when they hold the same responsibilities, ids, layers and edges (`guideline:technical-design` § The precision test).
+- **The session compares** the two derivations with each other and with the design's inventory (`pattern:technical-design-parts` § Shape, part 3). The derivations match when they hold the same responsibilities, ids, layers and edges (`guideline:technical-design` § The precision test; ids, `pattern:technical-design-parts` § Shape, part 3).
 - **Run on everything,** never sampled (`guideline:design-checks` § The Checks).
 
 ## Findings

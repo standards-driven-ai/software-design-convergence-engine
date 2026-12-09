@@ -19,11 +19,11 @@ related_records:
 
 ## What
 
-Split `guideline:function-layers` into per-value data in `registry:function-layers`, interface patterns and worked decompositions, once the staged app standards import, which changes that guideline, has merged. Category: improvement.
+Split `guideline:function-layers` into interface patterns and worked decompositions, once the staged app standards import, which changes that guideline, has merged. Category: improvement.
 
 ## Why It Matters
 
-The worked examples are shapes an implementer copies, and the layers table is per-value data with a second home in the implementation engine; stated as patterns and a registry, each has one home and can be checked.
+The worked examples are shapes an implementer copies, and the per-layer definitions in § Layers and § Generic operations and named rules repeat what `registry:function-layers` holds per value, with a further copy in the implementation engine's layered-functions guideline; stated as patterns and a registry, each has one home and can be checked.
 
 ## Context to Resume
 
@@ -35,4 +35,4 @@ The worked examples are shapes an implementer copies, and the layers table is pe
 
 ## Intended Shape
 
-`registry:function-layers` holds the layers' per-value data once; `entry-shell` and `package-wrapper` interface patterns; one decomposition per worked example; the guideline keeps the DAG rule, one responsibility to test, the generic-versus-named working rule, managers and purity.
+`registry:function-layers` is the one home of each layer's definition; `entry-shell` and `package-wrapper` interface patterns; one decomposition per worked example; the guideline keeps the DAG rule, one responsibility to test, the generic-versus-named working rule, managers and purity.

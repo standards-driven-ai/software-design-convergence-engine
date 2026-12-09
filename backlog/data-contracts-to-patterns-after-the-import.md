@@ -22,7 +22,7 @@ Split `guideline:data-contracts-and-validation` into the patterns it names and c
 
 ## Why It Matters
 
-The guideline names shapes it never states: "one documented error envelope", what an event payload carries, how an event is named. Every design re-derives them, and two designs differ.
+The guideline names "one documented error envelope" and never states it, and states what an event payload carries and how an event is named only as prose rules, not as shapes with fields. Every design re-derives them, and two designs differ.
 
 ## Context to Resume
 

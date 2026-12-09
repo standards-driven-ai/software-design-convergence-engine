@@ -1,0 +1,30 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25bf4-f1d4-779f-a6ba-4f6fb6c25e6c
+ran_at: 2026-12-09T17:58:00Z
+branch: review/post-launch
+mode: agentic
+# Range reviewed: design #3: 65ff1c7, committed after the last logged run (405d160..65ff1c7).
+reviewed_head: 65ff1c70ed4ebad58431a75b4949389be02ea673
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standard-form
+  - standards-conformance
+  - token-efficiency
+  not_applicable:
+  - hidden-choice
+  - versioning-semantics
+catches:
+  - {by: standards-conformance, class: violation, note: "the HTTP contracts bullets pointed to http-apis records not selected and dropped ratified clauses; reverted to the ratified rules pending a ruling on where they belong"}
+  - {by: reference-semantics, class: violation, note: "two bullets credited clauses to the status-code registry that it does not hold; gone with the revert"}

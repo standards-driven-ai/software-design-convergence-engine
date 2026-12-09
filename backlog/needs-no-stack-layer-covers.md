@@ -8,7 +8,7 @@ backlog_item_status: open
 categories: [gap]
 discovered_on: 2026-12-09
 discovered_by: "A Software Design session testing the stack-selection method on invented briefs, 2026-12-09"
-trigger: "Met on 2026-12-09: every one of four tested products had needs outside the stack layers, the Decision's own revisit condition"
+trigger: "A selection raises a need no stack layer covers, the Decision's own revisit condition"
 concerns: [standards-packages]
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
@@ -57,4 +57,4 @@ Layers for the needs every tested product had and no layer of `registry:stack-la
 
 - **Defined target:** a new Decision, made under the revisit condition above, that adds the layers it accepts to `registry:stack-layers` with their meanings and hard-to-reverse marks; `pattern:technical-design-parts` § Shape, part 25 covers them; the recommendation's shape and example ({record_kind: pattern, record_uuid: 18ea774a-9b43-44bc-978f-0e3b10e855b6, record_title: "A Stack Recommendation"}) list them. The hard-to-reverse marks follow the criterion `backlog:review-at-selection-outcomes-and-reach` proposes.
 - **Done when** the four kinds of product above can be selected with no need left outside the layers except ones the Decision names as deliberately outside.
-- **Trigger that reopens it:** already met; it is reopened again whenever a selection raises a need no layer covers.
+- **Trigger that reopens it:** a selection raises a need no layer covers. It was met on 2026-12-09, when every one of four tested products had needs outside the stack layers.

@@ -46,9 +46,9 @@ Full precision internally, rounded once at an output or storage boundary with ha
 
 - Resource-oriented paths and verbs; ask whether the resource already exists before adding an endpoint.
 - Contract first: the API description is written before the handler.
-- Paths carry their major version from the first release (`/v1`): the http-apis module's {record_kind: guideline, record_uuid: f05f62a5-8b31-4813-a8cd-54e327a17bf8, record_title: "RESTful Endpoint Structure"} § Versioning.
-- `409` for a conflict with the target's current state, `500` for an unexpected failure with no internal detail: the http-apis module's {record_kind: registry, record_uuid: 8f800b1d-5a39-4f32-926c-6236fbdcbd4f, record_title: "HTTP Status Codes"}.
-- `422` for every validation failure, field by field, in one documented error envelope: the http-apis module's {record_kind: registry, record_uuid: 8f800b1d-5a39-4f32-926c-6236fbdcbd4f, record_title: "HTTP Status Codes"}.
+- Every HTTP API path carries its major version from the first release (`/v1`); a breaking change takes the next major version (`/v2`), run beside the old until clients have moved, and an additive change takes none.
+- `409` for a request that conflicts with the target's current state, whether or not time or other work could clear the conflict, with the API's own state-refusal code where a condition of the domain refuses it; `500` for an unexpected failure, carrying no internal detail.
+- `422` for every validation failure, reported field by field, each naming the field and the rule it broke; `400` only for a request that cannot be parsed; one documented error envelope.
 - `404` instead of `403` where a resource's existence is sensitive, as in a public app.
 - Idempotency keys for retried unsafe operations; `ETag`/`If-Match` for updates to shared resources; ISO-8601 times with offset.
 - A list that is paged uses one of the two facets of the facet type `paging-style`, chosen per list and stated in its contract: `paging-style-cursor` (§ When a List Is Paged by Cursor) or `paging-style-limit-offset` (§ When a List Is Paged by Limit and Offset). A list that is not paged states its bound.

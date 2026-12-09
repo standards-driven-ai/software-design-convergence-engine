@@ -1,0 +1,31 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25bf5-a247-700f-80d9-286b11c21e47
+ran_at: 2026-12-09T17:59:00Z
+branch: review/post-launch
+mode: agentic
+# Range reviewed: this branch, review/post-launch, round 1 (c544e76..69cecf2).
+reviewed_head: 69cecf2a1b855ed4ff618f29e4c4b956a96bd29d
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: external-claims, class: violation, note: "the Progress bullet named a pull request without its title and read date; cited"}
+  - {by: explain-back, class: violation, note: "the Progress bullet did not say why principles and naming-rules are selected; added"}
+  - {by: standards-conformance, class: violation, note: "the item's target, trigger and blocker still required a release; aligned with the commit pin"}

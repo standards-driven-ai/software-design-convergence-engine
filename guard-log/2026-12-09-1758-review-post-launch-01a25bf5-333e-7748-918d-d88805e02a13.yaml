@@ -1,0 +1,33 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25bf5-333e-7748-918d-d88805e02a13
+ran_at: 2026-12-09T17:58:00Z
+branch: review/post-launch
+mode: agentic
+# Range reviewed: design #4, whole (a90e05c..103ce58).
+reviewed_head: 103ce586c091d7ffdd838fe17bee3b92f54cf356
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: external-claims, class: violation, note: "backlog claims with no source; marked TODO(verify) or cited"}
+  - {by: reference-integrity, class: violation, note: "a backlog item rested on a record that does not hold its premise; it now cites the item that does"}
+  - {by: standards-conformance, class: violation, note: "backlog items cited Software Product records by typed reference; now named in prose"}
+  - {by: standards-conformance, class: violation, note: "a backlog item was written as a test report; retitled as the retest it defers"}
+  - {by: standards-conformance, class: advisory, note: "two trigger fields recorded an event; restored to conditions, the event noted in the body"}

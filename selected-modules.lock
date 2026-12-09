@@ -6,7 +6,7 @@
 # `facet_instances` lists each facet instance in force here: its facet type, the module whose facet registry defines it
 # (`defined_by`, null for this repository's own), whether a selection lists it, the bundle that did, and the modules
 # that assert it.
-selection_sha256: f5dd7d98de8a7717a4601bff0c7a04e08201010723e9b2b0cdd19fcbfea6cc76
+selection_sha256: 903e7450e575ebc52d71c5989eb2e01b0021875bce605ce13ef10920b20ac0cf
 bundles: []
 facet_instances: []
 modules:
@@ -14,8 +14,8 @@ modules:
   module_uuid: 1693f4c4-fb7b-497c-9911-b42ecf36e73d
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/technology/general/design-principles
   tree: 5b0bcc30a4a01987c105b8d755ef0c4b62c14037
   content_sha256: 29612ea9388e8c68d22c649cb9f43e58f12032144880a621d47ee2ef9328921a
@@ -25,30 +25,30 @@ modules:
   module_uuid: 8f48321c-d774-4920-8936-499a42d35c5e
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/technology/general/events-and-messaging
-  tree: a6a0ddcfa9db71a0e1b04d738c8028e0ad22dd07
-  content_sha256: f61ee67a9d5f0816b16000adadfb08b9921384218d328925063a6280081ca081
+  tree: 3d0820afaf0a36e409f7008fd78d3c2701b0f7b5
+  content_sha256: 5bb1b49fbc5f058284720a84a11fd7465597cba2f46be97608419132e36fec15
   from_bundle: null
   required_by: null
 - module_slug: http-apis
   module_uuid: 1add3ad3-c0d7-474b-b21d-d00a2aa24dba
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/technology/general/http-apis
-  tree: 31d48d5f9356f178f6cfc75c9978aea3d8fb6303
-  content_sha256: ef7f61325953016107bcd3081547b495f59e4154590da8e8cd0d5fd6844124ff
+  tree: febdd7858a2b0b009f871b4e0bc0ba64bed46d14
+  content_sha256: 1b9e2d7c765c405d3431b86f05d08d67565e6e7a0e44e2a802df79a02dac7e42
   from_bundle: null
   required_by: null
 - module_slug: naming-rules
   module_uuid: 7aba3f24-bb93-40ee-a853-e4f26a9a798a
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/general/naming-rules
   tree: 79bb18795aee20a8a4aeb0ee6f163b50630bf816
   content_sha256: 727f8714f5d730fea3b99d20101b94564ee421b652e4130bd7aab2c9a499380a
@@ -58,8 +58,8 @@ modules:
   module_uuid: 38ef1e46-1eba-4a01-addd-451cb9d9b9b2
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/general/principles
   tree: 3a325bbf104662bc9c1e914653f158e390eda2d7
   content_sha256: 5244f291e8502fbcb1036b7230532cbe39719096f7cd479161a3a218b3880834
@@ -69,8 +69,8 @@ modules:
   module_uuid: 8e277087-f1d6-486f-b330-a5d902e3f4b5
   source_slug: convergence-engine-standards
   url: https://github.com/standards-driven-ai/convergence-engine-standards.git
-  rev: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
-  commit: fb9ba72563762a0e8a438df6cd0b4bdaa4dca38f
+  rev: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
+  commit: 5ef72204f8c3c9a77ac90cc5accd4115b8396c5a
   path: standard-modules/technology/general/technology-facets
   tree: dbc9665bca56265af742bf7007a5e9e0ced5b713
   content_sha256: 61ee51fc8887b2f1e79daa235f8270cfdeafa5fe79f918f887534fb734b5d7fd

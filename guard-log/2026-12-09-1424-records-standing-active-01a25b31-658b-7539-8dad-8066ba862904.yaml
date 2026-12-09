@@ -1,0 +1,27 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a25b31-658b-7539-8dad-8066ba862904
+ran_at: 2026-12-09T14:24:00Z
+branch: records/standing-active
+mode: agentic
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: intake-completeness, class: violation, note: "description lacked a request ledger with states and a questions section; rewritten, re-run clean"}
+  - {by: decision-retrospective, class: advisory, note: "description now cites guideline:writing-records § What Gets Recorded for why the draft was stale"}

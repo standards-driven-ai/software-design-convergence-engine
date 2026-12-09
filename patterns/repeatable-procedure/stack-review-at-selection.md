@@ -4,7 +4,7 @@ pattern_slug: stack-review-at-selection
 title: "The Review at Selection"
 record_schema_version: 1
 scope: repository
-standing: draft
+standing: active
 pattern_type: repeatable-procedure
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}

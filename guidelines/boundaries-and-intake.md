@@ -2,9 +2,9 @@
 guideline_uuid: 57d55eb8-6170-4b45-94ae-a8dd24bfde3d
 guideline_slug: boundaries-and-intake
 title: "Design's Boundaries and Intake"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: b5fd20a5-193c-4eb4-b9c4-388072bca904, record_title: "Software Design's side of its boundaries"}
   - {record_kind: decision, record_uuid: 4f2070d7-d1b0-436f-9630-8da240928a15, record_title: "Design takes in a use case that meets its intake requirements, whoever made or supplied it"}
   - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}

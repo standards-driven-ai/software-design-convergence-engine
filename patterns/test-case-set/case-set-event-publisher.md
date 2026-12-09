@@ -2,11 +2,11 @@
 pattern_uuid: e258afeb-5063-4ba2-8976-fc8a7e434bd3
 pattern_slug: case-set-event-publisher
 title: "Case Set: Event Publisher"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: test-case-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

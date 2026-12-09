@@ -2,9 +2,9 @@
 guideline_uuid: 28ec4ed6-5951-4b93-9ff7-bced5f238cf8
 guideline_slug: endpoint-specification
 title: "Endpoint Specification: Contract File and Semantics Document"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 7da50089-2f78-4fec-8dba-2012e5e4e4a3, record_title: "A design specifies its endpoints in a contract file and a semantics document"}
   - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary"}
 ---

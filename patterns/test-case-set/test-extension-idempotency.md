@@ -2,11 +2,11 @@
 pattern_uuid: 2ce6a34b-43ba-421c-9557-0e245c3e453a
 pattern_slug: test-extension-idempotency
 title: "Test Extension: Idempotency"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: test-case-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

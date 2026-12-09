@@ -2,9 +2,9 @@
 guideline_uuid: b320b6b3-e157-4191-b609-f42edecbc854
 guideline_slug: technical-design
 title: "Technical Design"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 85479847-c702-4872-a8d2-634cf8d8669a, record_title: "A technical design is precise enough that independent implementers fulfil the same responsibilities, layers and call graph"}
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
   - {record_kind: decision, record_uuid: ab372859-1720-4ed0-9397-d1b352de82de, record_title: "Working principle: a design lists every step that carries behaviour as a typed line, expanded by type definitions"}

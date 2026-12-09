@@ -2,9 +2,9 @@
 guideline_uuid: 7a4bee62-5750-435a-a4e8-7a6079d49acd
 guideline_slug: function-layers
 title: "Layered Functions"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: e963fbb9-7b40-4265-a7e5-bb5ee057f057, record_title: "Every design decomposes into atomic, composed and use-case functions behind a thin entry shell"}
   - {record_kind: decision, record_uuid: 47533aa4-9e48-4d40-b012-6436bb61fe68, record_title: "A design wraps a third-party package used in several places in one function of our own that states our intent"}
   - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}

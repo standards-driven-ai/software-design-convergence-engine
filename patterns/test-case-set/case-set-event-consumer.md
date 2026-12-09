@@ -2,11 +2,11 @@
 pattern_uuid: c0d4092e-f389-40af-96c1-9b3495f2d545
 pattern_slug: case-set-event-consumer
 title: "Case Set: Event Consumer"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: test-case-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 

@@ -2,12 +2,13 @@
 pattern_uuid: 18ea774a-9b43-44bc-978f-0e3b10e855b6
 pattern_slug: stack-recommendation
 title: "A Stack Recommendation"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: data-shape
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
+related_records:
   - {record_kind: guideline, record_uuid: c73d1e5c-dbd3-4d1c-89b9-f690d013114b, record_title: "Stack Selection"}
 ---
 

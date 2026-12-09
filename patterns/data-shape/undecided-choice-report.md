@@ -2,12 +2,13 @@
 pattern_uuid: 4b308c76-ac67-444d-86ae-0b1ab2cb5482
 pattern_slug: undecided-choice-report
 title: "The Undecided-Choice Report"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: data-shape
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 85479847-c702-4872-a8d2-634cf8d8669a, record_title: "A technical design is precise enough that independent implementers fulfil the same responsibilities, layers and call graph"}
+related_records:
   - {record_kind: guideline, record_uuid: b320b6b3-e157-4191-b609-f42edecbc854, record_title: "Technical Design"}
 ---
 

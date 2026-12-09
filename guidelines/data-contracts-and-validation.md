@@ -2,9 +2,9 @@
 guideline_uuid: 9022c13c-4412-4bc8-9104-3262bd1ad27c
 guideline_slug: data-contracts-and-validation
 title: "Data, Contracts and Validation"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary"}
   - {record_kind: decision, record_uuid: 433ae0f9-8d3c-4734-96d8-887cace9b3e7, record_title: "Validation runs in its fixed order and reports every failure it can determine"}
   - {record_kind: decision, record_uuid: 0edd8e1e-a58d-49d6-930c-a0c1b3ee079c, record_title: "An HTTP path carries its version from the first release"}

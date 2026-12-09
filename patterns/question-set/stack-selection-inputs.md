@@ -2,12 +2,13 @@
 pattern_uuid: 73e51141-03d6-4781-bca7-ee64adfa3d88
 pattern_slug: stack-selection-inputs
 title: "The Questions for a Stack Selection's Inputs"
-record_schema_version: 1
+record_schema_version: 2
 scope: repository
 standing: active
 pattern_type: question-set
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
+related_records:
   - {record_kind: guideline, record_uuid: c73d1e5c-dbd3-4d1c-89b9-f690d013114b, record_title: "Stack Selection"}
 ---
 

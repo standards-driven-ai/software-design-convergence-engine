@@ -2,9 +2,9 @@
 guideline_uuid: 5940022d-e85a-4bf7-8536-83e3b83df9f2
 guideline_slug: browser-origin-allowlist
 title: "Browser-Origin Trust Is an Environment-Scoped Allowlist"
-record_schema_version: 1
+record_schema_version: 2
 standing: active
-related_records:
+governed_by:
   - {record_kind: decision, record_uuid: 2d87aefa-d7ab-4e3a-99b5-6beccbbbdee7, record_title: "An API edge admits browser origins only from an allowlist per environment, on every response"}
 ---
 

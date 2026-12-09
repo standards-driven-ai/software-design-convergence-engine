@@ -3,7 +3,7 @@ guideline_uuid: c73d1e5c-dbd3-4d1c-89b9-f690d013114b
 guideline_slug: stack-selection
 title: "Stack Selection"
 record_schema_version: 1
-standing: draft
+standing: active
 related_records:
   - {record_kind: decision, record_uuid: a4f54e25-8cfd-4a6d-8c77-76860e09cfca, record_title: "How a product's stack is selected, recorded and reviewed"}
 ---

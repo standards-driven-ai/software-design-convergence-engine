@@ -3,7 +3,7 @@ registry_uuid: 05411b0d-3f07-4a22-9520-eb38434b07d3
 registry_slug: stack-layers
 title: "Stack Layers"
 record_schema_version: 1
-standing: draft
+standing: active
 ---
 
 # Stack Layers

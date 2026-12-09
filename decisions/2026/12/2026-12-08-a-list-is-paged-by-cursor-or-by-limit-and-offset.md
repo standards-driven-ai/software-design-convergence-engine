@@ -6,6 +6,7 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-08
 concerns: [vocabulary]
+ratified: {member_uuid: d34b098e-07cd-4331-9010-6bf509f0f0dc, capability: ratify-decision, ratified_on: 2026-12-09, stated_at: "2026-12-09T16:16:50Z"}
 extends:
   - {record_kind: decision, record_uuid: 3bc33f3a-68b4-433c-b6f0-f9a3b34557b8, record_title: "Data, contracts and validation follow one set of rules at every boundary", section: Decision}
 ---

@@ -6,6 +6,7 @@ record_schema_version: 1
 scope: repository
 decided_on: 2026-12-08
 concerns: [repository-structure]
+ratified: {member_uuid: d34b098e-07cd-4331-9010-6bf509f0f0dc, capability: ratify-decision, ratified_on: 2026-12-09, stated_at: "2026-12-09T16:16:50Z"}
 ---
 
 # Each service owns its stored data, and other services receive projections of it

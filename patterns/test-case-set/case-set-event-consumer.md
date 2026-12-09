@@ -78,4 +78,4 @@ extensions:
 
 ## Conformance Question
 
-> Does the handler's test specification hold every base case (the claim cases wherever the consumer claims), the cases of the one variant its rules select and the idempotency extension's, and escalate a retry policy the handler documents of its own?
+> Does the handler's test specification hold every base case, the cases of the one variant its rules select and the idempotency extension's (its claim cases wherever the consumer claims), and escalate a retry policy the handler documents of its own?

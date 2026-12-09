@@ -49,7 +49,7 @@ The design makes the decisions. Implementation fulfils them with the variances a
 - **Packages.** A design binds a responsibility to a named package through a type parameter whose values the selected standard defines, or states a kind of package as a constraint the implementation satisfies under its library criteria.
 - **Undecided means reported.** A difference that the design, its types and the standards did not decide is a gap to report, never an implementer's choice.
 - **A closed inventory.** An implementation has exactly the functions the rules produce. Work no rule produces is raised: if it would add a function or change a result at a boundary, the implementer stops and raises it; otherwise it proceeds inline and reports it. The functions the rules produce include the composed units `guideline:function-layers` § One responsibility to test calls for; that rule is one the inventory is drawn from, not a licence for an implementer to add units.
-- **The feedback path.** Every implementation session lists the choices no document decided, each tagged: found by reading or by running; blocks or proceeds; and its home. Reports are de-duplicated before anyone rules.
+- **The feedback path.** Every implementation session lists the choices no document decided, in the form of `pattern:undecided-choice-report`, each entry tagged with its home below. Reports are de-duplicated before anyone rules.
 
 | Home | Who rules |
 | --- | --- |

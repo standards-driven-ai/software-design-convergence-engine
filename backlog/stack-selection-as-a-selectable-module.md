@@ -29,6 +29,7 @@ Release the stack-selection method as a standards module that fills this engine'
 - `engine.yaml` declares the slot without `required`, since the kernel's `engine-module defaults` stops when a required slot is left unfilled and no module fills this one yet (the kernel's `artifact-types/registry.md` § Engine Identity and § Module Selection and Lock).
 - A slot's definition lives in a slot registry (`registries/slots.md`) in a module in force or in the selecting repository; the module that fills the slot usually holds it, so selecting the module brings the definition.
 - An engine cites only the kernel and the standards it selects, so once the method is a module, this engine's guideline either moves into it or becomes the engine's override of it; `registry:stack-layers` moves with the method.
+- The method's steps and records are patterns since `decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns` (`pattern:stack-selection-inputs`, `pattern:layered-stack-evaluation`, `pattern:stack-review-at-selection`, `pattern:stack-recommendation`, `pattern:onboarding-a-product-stack`, `pattern:stack-review`); they move with the method too.
 
 ## Intended Shape
 

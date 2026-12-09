@@ -14,21 +14,23 @@ The checks a technical design passes before it is offered for ratification, who 
 
 ## The Checks
 
-A technical design is offered for ratification only after these checks pass. Each finding names the part of the design and the standard it breaks.
+A technical design is offered for ratification only after these checks pass. Each is a guardrail, which states its question, its checklist and how its findings are classed; each finding names the part of the design and the standard it breaks.
 
-| # | Check | Passes when | Kind |
+| # | Check | Guardrail | Kind |
 | --- | --- | --- | --- |
-| C1 | Intake | Every use case designed met `guideline:boundaries-and-intake` | rule-based |
-| C2 | Completeness | Every part of `pattern:technical-design-parts` is present, or stated as not applicable with a reason | rule-based |
-| C3 | Traceability | Every acceptance criterion has positive and negative test specifications; criteria map to responsibilities many-to-many, so a responsibility may serve several criteria; full coverage of the behaviour is reached through the responsibilities that map the use case to the design | rule-based |
-| C4 | Layers and edges | Every responsibility has one layer from `registry:function-layers`; every call edge is allowed and the graph has no cycles; managers appear only on use-case responsibilities (`guideline:function-layers`) | rule-based |
-| C5 | Explicit interfaces | No responsibility's inputs or outputs, and no contract, use an opaque aggregate for a known field set (`guideline:interfaces-and-naming`) | model-run |
-| C6 | Boundary rules | Validation order, error envelope, schema versions and the other rules of `guideline:data-contracts-and-validation` hold | model-run |
-| C7 | Negative tests | Every validation rule, authorization gate and documented error has a negative test specification | rule-based |
-| C8 | Deferrals | Every deferred item has a target, a trigger and the gap meanwhile | rule-based |
-| C9 | No invention | Every requirement traces to a use case, a standard or a ruling; anything else is an open question | model-run |
-| C10 | Vendor independence | No vendor or transport identity in a domain name, path or contract | model-run |
-| C11 | Precision | Two readers, given only the design and its standards, independently derive the responsibility inventory, layers and call graph, and the derivations match | model-run, by independent readers |
+| C1 | Intake | `guardrail:design-intake` | rule-based |
+| C2 | Completeness | `guardrail:design-completeness` | rule-based |
+| C3 | Traceability | `guardrail:design-traceability` | rule-based |
+| C4 | Layers and edges | `guardrail:design-layers-and-edges` | rule-based |
+| C5 | Explicit interfaces | `guardrail:design-explicit-interfaces` | model-run |
+| C6 | Boundary rules | `guardrail:design-boundary-rules` | model-run |
+| C7 | Negative tests | `guardrail:design-negative-tests` | rule-based |
+| C8 | Deferrals | `guardrail:design-deferrals` | rule-based |
+| C9 | No invention | `guardrail:design-no-invention` | model-run |
+| C10 | Vendor independence | `guardrail:design-vendor-independence` | model-run |
+| C11 | Precision | `guardrail:design-precision` | model-run, by independent readers |
+
+The guardrails are selected in `.engine-review.yaml` over the surface that holds technical designs once designs have a home in this repository, and the rule-based ones once their code exists (`backlog:select-the-design-check-guardrails`).
 
 **Every check runs on everything it applies to.** No check is sampled, C11 included.
 

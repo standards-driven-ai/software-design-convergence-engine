@@ -33,4 +33,4 @@ Run by hand, rule-based checks cost model turns and can be missed; a tool is che
 
 ## Intended Shape
 
-One program with a subcommand per check group, reporting findings in the kernel's lint format.
+One hybrid guardrail per rule-based check, in `guardrails/software_design_guardrails/` (the kernel's `guideline:engine-guardrails`), whose plan settles every item in code and asks no question: the code behind `guardrail:design-intake`, `guardrail:design-completeness`, `guardrail:design-traceability`, `guardrail:design-layers-and-edges`, `guardrail:design-negative-tests` and `guardrail:design-deferrals` (`decision:2026-12-09-design-checks-are-guardrails-and-the-stack-selection-steps-are-patterns`). Each is selected as it lands (`backlog:select-the-design-check-guardrails`).

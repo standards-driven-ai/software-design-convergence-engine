@@ -1,0 +1,46 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27cd0-86cf-74e8-bafe-ec9fab96e3d0
+ran_at: 2026-12-16T03:06:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: ee3d0234778db06b72d3308e0c77093228802c0b
+lint:
+  findings: {}
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: reference-integrity, class: violation, note: "quote and hybrid-code facts credited to the wrong owner; cite guardrail:design-precision and guideline:engine-guardrails"}
+  - {by: reference-integrity, class: violation, note: "copied kernel measures; rewritten around guideline:review-battery § Costs"}
+  - {by: reference-integrity, class: violation, note: "Software Product item cited by description; cited by path and branch"}
+  - {by: reference-integrity, class: violation, note: "kernel owners described not cited; cite guideline:standard-modules and backlog:sample-workspace-from-the-kernel"}
+  - {by: reference-integrity, class: escalation, note: "pending ruling and context-tool behaviour had no owner; cite the maintainer's statement of 2026-12-15"}
+  - {by: reference-semantics, class: violation, note: "floor and result kind cited without a commit; cited at their commits"}
+  - {by: reference-semantics, class: violation, note: "'follows the version it pins' wrong; module not yet selected"}
+  - {by: external-claims, class: violation, note: "several uncited claims about other repositories and kernel gaps; cited or narrowed"}
+  - {by: external-claims, class: escalation, note: "session observations of a workspace as external facts; put to the maintainer"}
+  - {by: standards-conformance, class: violation, note: "kernel already measures battery cost (report-costs); cost item rewritten"}
+  - {by: standards-conformance, class: violation, note: "slug coined 'design battery'; renamed measure-the-review-battery-cost-on-a-design"}
+  - {by: standards-conformance, class: escalation, note: "event floor question kept in this engine; target now leaves the ruling to the module"}
+  - {by: ruling-conformance, class: violation, note: "moved-use-case item departed from intake item 1; reworded to follow it"}
+  - {by: ruling-conformance, class: advisory, note: "gap-meanwhile lines read as interim rules; restated as failing checks or Assumptions"}
+  - {by: ratification-backing, class: violation, note: "'as ruled' named no ruling; cites the maintainer's statement and says it is in no record yet"}
+  - {by: intake-completeness, class: violation, note: "asks not listed with states; description rewritten"}
+  - {by: intake-completeness, class: violation, note: "Q-D1 already answered by the owning-repository Decision; dropped"}
+  - {by: intake-completeness, class: violation, note: "Q-D2 listed no owners checked; owners named"}
+  - {by: decision-retrospective, class: advisory, note: "mutation item now relates backlog:test-case-procedures-after-the-import"}

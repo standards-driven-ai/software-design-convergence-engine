@@ -1,0 +1,35 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27d5a-951e-750c-88ab-2c9c74957c01
+ran_at: 2026-12-16T05:36:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: a292120f3ef53617ac815f03b95fd466135fc340
+reviewed_since: 7ae12811f086c4c43a6023c4d424de8c05df0435
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: intake-completeness, class: violation, note: "session observation left in the moved-use-case item; restated in general terms"}
+  - {by: external-claims, class: violation, note: "mutation ruling cited with no record; cited by its steward request"}
+  - {by: reference-semantics, class: violation, note: "design-checks said to list the mutation check; clause dropped"}
+  - {by: ruling-conformance, class: violation, note: "meanwhile path departed from item 5 without a Decision; now a failing check put to the ratifier"}
+  - {by: reference-semantics, class: violation, note: "merged Software Product item cited by open pull request; cited at its merged commit"}
+  - {by: intake-completeness, class: advisory, note: "past-run report left in the measure item; dropped"}

@@ -27,7 +27,8 @@ A design built on a stale reading of its use cases is checked against the wrong 
 
 ## Context to Resume
 
-- **Depends on kernel work not yet recorded in the pinned kernel:** a citation of a living record that carries the version it applied, and a context tool that, following such a citation, shows what changed since that version. Either makes a moved use case detectable. Kernel items for both are being recorded by another session under steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245`; cite them here once they exist.
+- **What the pinned kernel already gives:** a citation is the record's UUID and the commit it was read at, and `task versions -- stale` reports one that a later altering Change has passed (`guideline:versioning` § Citations, rules 1 and 5). That detects a use case that moved after it merged.
+- **Depends on kernel work the pinned kernel does not cover:** a citation of a use case that sits in a parallel, unmerged request (§ Citations rule 2 allows only a merged commit, and rule 4 only a record changed in the same request); and a context tool that, following a citation, shows what changed since its read point (searched: `guideline:finding-context`, whose queries include none for it, and the kernel's backlog, which holds no item for it). Kernel items for both are being recorded by another session under steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245`; cite them here once they exist.
 - **Defined target:** item 1 says how a design cites a use case still being revised in a parallel request, and before a design is offered, and at each battery run, every use case it cites is compared with that use case's current text; a difference is a finding that names each changed part, and the design is re-cited and re-checked before it goes on.
 - **Known gap meanwhile:** nothing detects the move; a design built on an unmerged use case does not meet item 1, and its citation of that use case is a failing intake check put to the ratifier.
 

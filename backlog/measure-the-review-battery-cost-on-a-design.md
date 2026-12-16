@@ -26,7 +26,7 @@ A design is the largest result this engine reviews, and the battery runs on ever
 
 ## Context to Resume
 
-- Software Product recorded the same kind of measurement for its reproducibility check in its `backlog/reproducibility-check-method.md` (at commit `54389ad2f61971422aea859d6269e96f32601c10`, on an unmerged branch of that repository).
+- Software Product recorded the same kind of measurement for its reproducibility check in its `backlog/reproducibility-check-method.md` (proposed in that repository's pull request 6, "Record the intake gaps from the first routed use cases", standards-driven-ai, https://github.com/standards-driven-ai/software-product-convergence-engine/pull/6, an open draft when read on 2026-12-15; cite it at the merged commit once that request merges (the kernel's `guideline:versioning` § Citations, rule 2)).
 - The battery cannot yet run over results kept in a workspace (this engine's side: `backlog:design-guardrails-where-designs-live`), so `report-costs` has no battery run there to measure.
 - **Defined target:** for the next full battery over a design, with `advanced.measurement.battery_costs` on: the `report-costs` table per guard and in total, kept in the run log's `cost` block, beside the design's size (parts, owned files); and a recommendation to the maintainer if any guard is out of proportion.
 - **Known gap meanwhile:** no design battery has a measured cost; when a run is not measured, `report-costs` says so and the run log carries no `cost` block (`guideline:review-battery` § Costs).

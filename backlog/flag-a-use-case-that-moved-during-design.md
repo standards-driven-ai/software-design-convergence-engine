@@ -27,7 +27,7 @@ A design built on a stale reading of its use cases is checked against the wrong 
 
 ## Context to Resume
 
-- **Depends on kernel work:** the maintainer's statement in steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245` (2026-12-15) rules that relationships to living records carry the version applied, and that the context tool, following one, returns the text at the cited version, the current text, the diff and the Changes between them; the form of the version cited is still to be ruled. None of this is yet in a kernel record. Once built, it makes a moved use case detectable.
+- **Depends on kernel work not yet recorded in the pinned kernel:** a citation of a living record that carries the version it applied, and a context tool that, following such a citation, shows what changed since that version. Either makes a moved use case detectable. Kernel items for both are being recorded by another session under steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245`; cite them here once they exist.
 - **Defined target:** item 1 says how a design cites a use case still being revised in a parallel request, and before a design is offered, and at each battery run, every use case it cites is compared with that use case's current text; a difference is a finding that names each changed part, and the design is re-cited and re-checked before it goes on.
 - **Known gap meanwhile:** nothing detects the move; a design built on an unmerged use case does not meet item 1, and its citation of that use case is a failing intake check put to the ratifier.
 

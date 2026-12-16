@@ -29,9 +29,9 @@ A rule that cannot be met is either skipped silently or blocks every ratificatio
 
 - `decision:2026-12-08-test-cases-are-derived-from-case-sets` sets up the case sets; `guideline:technical-design` § Test cases item 5 adds the mutation check.
 - `backlog:test-case-procedures-after-the-import` will turn § Test cases into patterns and renumber its items; whichever lands second updates the other's item numbers.
-- **Ruled by the maintainer (2026-12-15), in the steward request that recorded this item:** the mutation check runs at implementation time, once code and tests exist. Its survivors may lead implementation to add tests, and may send missing cases back to the design (as `guideline:technical-design` § Test cases item 7 already sends gaps back). A design is ratified on its derived cases.
-- **Defined target:** item 5 says the check runs at implementation time, that implementation runs it, and how a survivor becomes a new test or a case sent back to the design; `guideline:design-checks` no longer lists it among the checks a design passes before ratification; the revision is backed by a Decision.
-- **Known gap meanwhile:** item 5 as written still asks for the check before ratification. Until it is revised, a design offered for ratification states that item 5 is deferred to implementation under this ruling, and the ratifier sees that statement with the design.
+- **Ruled by the maintainer (2026-12-15), in steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245`:** the mutation check runs at implementation time, once code and tests exist. Its survivors may lead implementation to add tests, and may send missing cases back to the design (as `guideline:technical-design` § Test cases item 7 already sends gaps back). A design is ratified on its derived cases.
+- **Defined target:** item 5 says the check runs at implementation time, that implementation runs it, and how a survivor becomes a new test or a case sent back to the design; the revision is backed by a Decision.
+- **Known gap meanwhile:** item 5 as written still asks for the check before ratification, so it is a failing check (`guideline:design-checks` § Failing checks): a design is not offered as passing it, and the unmet check goes to the ratifier with the design, citing this ruling as the reason it may be waived.
 
 ## Intended Shape
 

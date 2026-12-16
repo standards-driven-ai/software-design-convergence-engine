@@ -19,7 +19,7 @@ related_records:
 
 ## What
 
-A design cites each use case it realizes by its UUID and the merged commit it was read at, or, for a use case changed in the same request, by that request's Change (`guideline:boundaries-and-intake` § Intake requirements item 1). Item 1 does not cover a use case revised in a parallel request that has not merged. On the first product designed, the use cases were still being revised on their own branch while the design was written. The branch moved on, adding a use case and renumbering error flows, and nothing told the design session; a review guard noticed late. Category: gap.
+A design cites each use case it realizes by its UUID and the merged commit it was read at, or, for a use case changed in the same request, by that request's Change (`guideline:boundaries-and-intake` § Intake requirements item 1). Item 1 does not cover a use case revised in a parallel request that has not merged. A use case revised in a parallel request can change while a design is written (a use case added, error flows renumbered), and nothing tells the design session. Category: gap.
 
 ## Why It Matters
 

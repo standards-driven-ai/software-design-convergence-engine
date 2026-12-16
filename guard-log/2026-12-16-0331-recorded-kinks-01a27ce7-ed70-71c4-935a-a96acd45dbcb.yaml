@@ -1,0 +1,32 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27ce7-ed70-71c4-935a-a96acd45dbcb
+ran_at: 2026-12-16T03:31:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 7ae12811f086c4c43a6023c4d424de8c05df0435
+reviewed_since: 867696afb4ca7b7a905e14910d97407e140f748a
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: external-claims, class: violation, note: "absence claim on version-carrying citations, uncited and partly wrong; narrowed to what the kernel lacks, search stated"}
+  - {by: external-claims, class: violation, note: "absence claim on a workspace task lint with no search; search stated, configuration rule 4 cited"}
+  - {by: ruling-conformance, class: violation, note: "two items cited at branch commits against versioning § Citations rule 2; cited by pull request, dated"}

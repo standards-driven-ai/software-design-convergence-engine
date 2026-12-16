@@ -40,7 +40,7 @@ The method was ruled on 2026-12-08 and had not been applied end to end. The test
   - an offline-first field mobile app (`long-term`, days out of signal, zero records lost, a standing provider and identity directory, seven-year retention, a low tolerance for a vendor ending a product);
   - a regulated business-to-business API with data residency (`long-term`, customer-held keys, mutual TLS and signed requests, ten-year audit, operational-resilience duties, no standing provider);
   - an internal analytics tool (`long-term`, a warehouse over 3 TB now and 10 TB at growth, 15-minute freshness, a standing provider and region).
-- **What was run, all on 2026-12-09, by the method as written on `main` and on the branch of pull request #2 (`records/guidelines-to-patterns`), which moves its steps into patterns:**
+- **What was run, all on 2026-12-09, by the method as written in `guideline:stack-selection` read at `a90e05c` and in the patterns its steps then moved into, {record_kind: pattern, record_uuid: 366b7e14-be76-4550-846b-78d7877a4d06, record_title: "Evaluating a Stack Layer by Layer"} and the others:**
   - one selecting session applied the method to all four briefs;
   - two further sessions, each blind to the other and to the first, applied it to the regulated API brief, steps 1 to 5 (inputs to recommendation, without the review at selection);
   - an agent that made none of the selections ran the review at selection on all four proposed stacks, given the briefs and the stacks and no layer standard;

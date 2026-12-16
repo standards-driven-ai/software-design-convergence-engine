@@ -1,0 +1,36 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a27cd9-6983-709d-b380-4c6a8f6136e1
+ran_at: 2026-12-16T03:15:00Z
+branch: recorded-kinks
+mode: agentic
+reviewed_head: 867696afb4ca7b7a905e14910d97407e140f748a
+reviewed_since: ee3d0234778db06b72d3308e0c77093228802c0b
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  ran:
+  - decision-retrospective
+  - explain-back
+  - external-claims
+  - intake-completeness
+  - privacy-and-forbidden-names
+  - ratification-backing
+  - reference-integrity
+  - reference-semantics
+  - ruling-conformance
+  - standards-conformance
+  - token-efficiency
+  - versioning-semantics
+  not_applicable:
+  - hidden-choice
+  - standard-form
+catches:
+  - {by: external-claims, class: violation, note: "maintainer's statement cited with no record holding it; replaced by the kernel work it depends on"}
+  - {by: external-claims, class: violation, note: "Software Product item cited by branch; cited at a commit"}
+  - {by: reference-semantics, class: violation, note: "sample-workspace item cited for a lint task it does not name; reworded"}
+  - {by: reference-semantics, class: violation, note: "§ Costs misread on unmeasured runs; corrected"}
+  - {by: ruling-conformance, class: violation, note: "run 1 log recorded no lint findings though DECISION_PRINCIPLES was present; recorded here, run 1 omission put to the ratifier"}
+  - {by: standards-conformance, class: violation, note: "event-floor question not raised in the standards repository; open, Q-D4"}
+  - {by: external-claims, class: escalation, note: "session observations as external facts; Q-D3"}

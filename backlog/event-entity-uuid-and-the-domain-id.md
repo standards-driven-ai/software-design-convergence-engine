@@ -26,7 +26,7 @@ Two designers choose differently, so consumers of different services read the en
 
 ## Context to Resume
 
-- **The rule's owner** is the `events-and-messaging` module; a change to the floor is made there, behind its Decision (`2026-12-08-events-share-a-payload-floor-and-consumers-prove-handling` in that module, at the same commit). This engine does not yet select or pin the module (`backlog:select-the-standard-modules-these-standards-cite`). This item tracks the dependency; the ruling is the module's.
+- **The rule's owner** is the `events-and-messaging` module; a change to the floor is made there, behind its Decision (`2026-12-08-events-share-a-payload-floor-and-consumers-prove-handling` in that module, at the same commit). This engine does not yet select or pin the module (`backlog:select-the-standard-modules-these-standards-cite`). The question is routed there as its backlog item `event-payload-floor-entity-uuid-and-the-domain-id` (`backlog/event-payload-floor-entity-uuid-and-the-domain-id.md` in `convergence-engine-standards`, at commit `ca990ec88f83e793d4e99c4dc79df45a5d795e99`, on an unmerged branch). This item tracks the dependency; the ruling is the module's.
 - Options:
   1. `entity_uuid` replaces the domain id in the payload; the event type names what kind of entity it is.
   2. Both are carried; `entity_uuid` is generic routing data and the domain id is the contract field, and a check proves they are equal.

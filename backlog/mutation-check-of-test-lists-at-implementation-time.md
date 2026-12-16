@@ -1,7 +1,7 @@
 ---
 backlog_item_uuid: 7c87d15e-4f44-472d-be1c-246379054582
-backlog_item_slug: mutation-check-of-test-lists-before-code-exists
-title: "Checking a design's test lists by mutation before any code exists"
+backlog_item_slug: mutation-check-of-test-lists-at-implementation-time
+title: "Checking a design's test lists by mutation at implementation time"
 record_schema_version: 1
 scope: repository
 backlog_item_status: open
@@ -15,7 +15,7 @@ related_records:
   - {record_kind: decision, record_uuid: 04659aa6-4951-434a-bc83-694b04da7051, record_title: "A design derives each unit's test cases from one case set, its variant and its extensions, into unit and integration specifications"}
 ---
 
-# Checking a design's test lists by mutation before any code exists
+# Checking a design's test lists by mutation at implementation time
 
 ## What
 

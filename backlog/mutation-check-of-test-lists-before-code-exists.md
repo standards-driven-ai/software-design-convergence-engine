@@ -27,13 +27,14 @@ A rule that cannot be met is either skipped silently or blocks every ratificatio
 
 ## Context to Resume
 
-- `decision:2026-12-08-test-cases-are-derived-from-case-sets` sets up the case sets; this guideline adds the mutation check.
+- `decision:2026-12-08-test-cases-are-derived-from-case-sets` sets up the case sets; `guideline:technical-design` § Test cases item 5 adds the mutation check.
+- `backlog:test-case-procedures-after-the-import` will turn § Test cases into patterns and renumber its items; whichever lands second updates the other's item numbers.
 - Options:
   1. Move the check to after implementation: a design is ratified on its derived cases, and implementation's mutation run reports surviving mutants back as design gaps (`guideline:technical-design` § Test cases item 7 already sends gaps back).
   2. Check the list against a reference implementation written only to test the list, before ratification.
   3. Ratify in two steps: the design first, its test list once implementation's mutation run has been triaged.
 - **Defined target:** item 5 states when the mutation check runs relative to ratification, who runs it, and how its survivors reach the design; `guideline:design-checks` lists it at that point.
-- **Known gap meanwhile:** a design offered for ratification states that its test list has not yet been checked by mutation, and implementation reports surviving mutants back as gaps.
+- **Known gap meanwhile:** item 5 cannot pass before code exists, so it is a failing check (`guideline:design-checks` § Failing checks): a design is not offered as passing it, and the unmet check goes to the ratifier with the design.
 
 ## Intended Shape
 

@@ -18,7 +18,7 @@ related_records:
 
 ## What
 
-The event payload floor (the `events-and-messaging` module's pattern, `standard-modules/technology/general/events-and-messaging/patterns/data-shape/event-payload-floor.md` in `convergence-engine-standards`) recommends an `entity_uuid`: the identifier of the entity the event concerns. A design's events already carry that entity's domain identifier under its own name (for example `order_uuid`). The floor does not say whether `entity_uuid` replaces the domain id, or sits beside it with the same value. The first design to use the floor carried both. Category: gap.
+The event payload floor (the `events-and-messaging` module's pattern, `standard-modules/technology/general/events-and-messaging/patterns/data-shape/event-payload-floor.md` in `convergence-engine-standards`, read at commit `3bb989d4bbe8d85fa77f7098b4a2d0cd19e4038e` on its `main`) recommends an `entity_uuid`: the identifier of the entity the event concerns. A design's events already carry that entity's domain identifier under its own name (for example `order_uuid`). At that commit, the floor does not say whether `entity_uuid` replaces the domain id, or sits beside it with the same value. The first design to use the floor carried both. Category: gap.
 
 ## Why It Matters
 
@@ -26,13 +26,13 @@ Two designers choose differently, so consumers of different services read the en
 
 ## Context to Resume
 
-- **The rule's owner** is the `events-and-messaging` module; a change to the floor is made there, behind its Decision, and this engine follows the version it pins. This item holds the question for this engine until then.
+- **The rule's owner** is the `events-and-messaging` module; a change to the floor is made there, behind its Decision (`2026-12-08-events-share-a-payload-floor-and-consumers-prove-handling` in that module, at the same commit). This engine does not yet select or pin the module (`backlog:select-the-standard-modules-these-standards-cite`). This item tracks the dependency; the ruling is the module's.
 - Options:
   1. `entity_uuid` replaces the domain id in the payload; the event type names what kind of entity it is.
   2. Both are carried; `entity_uuid` is generic routing data and the domain id is the contract field, and a check proves they are equal.
   3. The floor names the field after the entity (`{entity}_uuid`) and drops the generic name.
-- **Defined target:** the floor, or this engine's `guideline:data-contracts-and-validation`, states which option holds, and the design guidance for events cites it.
-- **Known gap meanwhile:** a design carries both fields with the same value and says so in its events part; a consumer reads the domain id.
+- **Defined target:** the floor states which option holds, and this engine's design guidance for events cites the floor at the version it selects.
+- **Known gap meanwhile:** the question is unanswered, so designs may differ. The first design carried both fields with the same value; a design that must choose records its choice as an Assumption (the kernel's `guideline:assumptions-objections-and-waivers` § Assumptions).
 
 ## Intended Shape
 

@@ -19,7 +19,7 @@ related_records:
 
 ## What
 
-A design cites each use case it realizes at the commit it was read (`guideline:boundaries-and-intake` § Intake requirements item 1). On the first product designed, the use cases were still being revised on their own branch while the design was written. The branch moved on, adding a use case and renumbering error flows, and nothing told the design session; a review guard noticed late. Category: gap.
+A design cites each use case it realizes by its UUID and the merged commit it was read at, or, for a use case changed in the same request, by that request's Change (`guideline:boundaries-and-intake` § Intake requirements item 1). Item 1 does not cover a use case revised in a parallel request that has not merged. On the first product designed, the use cases were still being revised on their own branch while the design was written. The branch moved on, adding a use case and renumbering error flows, and nothing told the design session; a review guard noticed late. Category: gap.
 
 ## Why It Matters
 
@@ -27,10 +27,10 @@ A design built on a stale reading of its use cases is checked against the wrong 
 
 ## Context to Resume
 
-- **Depends on kernel rulings and tools:** the citation version form for relationships to living records is a pending ruling; the context tool, once built as ruled, returns for a cited living record the text at the cited version, the current text, the diff and the Changes between them. Either makes a moved use case detectable.
-- **Defined target:** before a design is offered, and at each battery run, every use case the design cites is compared with its current text on the use cases' branch; a difference is a finding that names each changed part, and the design is re-pinned and re-checked before it goes on.
-- **Known gap meanwhile:** a session re-reads each use case's branch head before offering the design, compares it with the commit cited, and records in its pull request whether any moved.
+- **Depends on kernel work:** the maintainer's statement in steward request `01a27cc1-6a21-72aa-b14b-cdf3a0253245` (2026-12-15) rules that relationships to living records carry the version applied, and that the context tool, following one, returns the text at the cited version, the current text, the diff and the Changes between them; the form of the version cited is still to be ruled. None of this is yet in a kernel record. Once built, it makes a moved use case detectable.
+- **Defined target:** item 1 says how a design cites a use case still being revised in a parallel request, and before a design is offered, and at each battery run, every use case it cites is compared with that use case's current text; a difference is a finding that names each changed part, and the design is re-cited and re-checked before it goes on.
+- **Known gap meanwhile:** nothing detects the move; a design built on an unmerged use case does not meet item 1, and its citation of that use case is a failing intake check put to the ratifier.
 
 ## Intended Shape
 
-A step in `guideline:boundaries-and-intake` (or `guideline:design-checks`), and a rule-based check once the kernel's citation version form and context tool exist.
+A step in `guideline:boundaries-and-intake` (or `guideline:design-checks`), backed by a Decision, and a rule-based check once the kernel's citation version form and context tool exist.

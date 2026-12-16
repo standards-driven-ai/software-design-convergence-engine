@@ -19,7 +19,7 @@ related_records:
 
 ## What
 
-This engine's guardrails (listed in `guideline:design-checks` § The Checks) are written for this engine's review battery: `guardrail:design-precision` reviews a design "through the diff that adds or changes it", the battery selects guardrails over `.engine-review.yaml`'s surfaces, and the rule-based ones are to be hybrid guardrails whose code lives in this engine's `guardrails/` package (the kernel's `guideline:engine-guardrails` § The Home; not yet built, `backlog:mechanize-design-checks`). A technical design is written in a workspace, which has none of that tooling, so the first design's guards were run by hand, as agents told which files to read. Category: gap.
+This engine's guardrails (listed in `guideline:design-checks` § The Checks) are written for this engine's review battery: `guardrail:design-precision` reviews a design "through the diff that adds or changes it", the battery selects guardrails over `.engine-review.yaml`'s surfaces, and the rule-based ones are to be hybrid guardrails whose code lives in this engine's `guardrails/` package (the kernel's `guideline:engine-guardrails` § The Home; not yet built, `backlog:mechanize-design-checks`). A technical design is written in a workspace, which has none of that tooling, so its guards can only be run by hand, as agents told which files to read. Category: gap.
 
 ## Why It Matters
 

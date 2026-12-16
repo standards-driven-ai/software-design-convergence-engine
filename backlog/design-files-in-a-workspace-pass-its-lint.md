@@ -18,11 +18,11 @@ related_records:
 
 ## What
 
-A technical design is written in a workspace, as a record with companion files (contracts, semantics, item schemas, event definitions, test specifications). When the first one was linted there:
+A technical design is written in a workspace, as a record with companion files (contracts, semantics, item schemas, event definitions, test specifications). Linted there:
 
-- every companion file, and the record itself, was `CONTENT_OUTSIDE_KINDS`, because no record kind in reach covered a design or its files;
-- lint could see the result kind's definition only after `engine-module sync` had been run in the workspace;
-- the workspace had no lint task of its own, so the session ran this engine's.
+- every companion file, and the record itself, is `CONTENT_OUTSIDE_KINDS` unless a record kind in reach covers a design and its files;
+- lint sees the result kind's definition only after `engine-module sync` has been run in the workspace;
+- a workspace has no lint task of its own, so a session runs an engine's.
 
 Category: gap.
 

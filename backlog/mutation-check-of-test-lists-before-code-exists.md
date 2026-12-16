@@ -23,19 +23,16 @@ related_records:
 
 ## Why It Matters
 
-A rule that cannot be met is either skipped silently or blocks every ratification. The first design offered reported it as not met; the next may not.
+A rule that cannot be met is either skipped silently or blocks every ratification.
 
 ## Context to Resume
 
 - `decision:2026-12-08-test-cases-are-derived-from-case-sets` sets up the case sets; `guideline:technical-design` § Test cases item 5 adds the mutation check.
 - `backlog:test-case-procedures-after-the-import` will turn § Test cases into patterns and renumber its items; whichever lands second updates the other's item numbers.
-- Options:
-  1. Move the check to after implementation: a design is ratified on its derived cases, and implementation's mutation run reports surviving mutants back as design gaps (`guideline:technical-design` § Test cases item 7 already sends gaps back).
-  2. Check the list against a reference implementation written only to test the list, before ratification.
-  3. Ratify in two steps: the design first, its test list once implementation's mutation run has been triaged.
-- **Defined target:** item 5 states when the mutation check runs relative to ratification, who runs it, and how its survivors reach the design; `guideline:design-checks` lists it at that point.
-- **Known gap meanwhile:** item 5 cannot pass before code exists, so it is a failing check (`guideline:design-checks` § Failing checks): a design is not offered as passing it, and the unmet check goes to the ratifier with the design.
+- **Ruled by the maintainer (2026-12-15), in the steward request that recorded this item:** the mutation check runs at implementation time, once code and tests exist. Its survivors may lead implementation to add tests, and may send missing cases back to the design (as `guideline:technical-design` § Test cases item 7 already sends gaps back). A design is ratified on its derived cases.
+- **Defined target:** item 5 says the check runs at implementation time, that implementation runs it, and how a survivor becomes a new test or a case sent back to the design; `guideline:design-checks` no longer lists it among the checks a design passes before ratification; the revision is backed by a Decision.
+- **Known gap meanwhile:** item 5 as written still asks for the check before ratification. Until it is revised, a design offered for ratification states that item 5 is deferred to implementation under this ruling, and the ratifier sees that statement with the design.
 
 ## Intended Shape
 
-A revision of item 5, backed by a Decision, that names a point in the flow where code exists.
+A revision of item 5, backed by a Decision, that moves the check to implementation time.

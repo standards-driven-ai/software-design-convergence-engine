@@ -18,7 +18,7 @@ related_records:
 
 ## What
 
-The review battery ran twice over the first technical design, with about a dozen model-run guards each time (the design session's report, 2026-12-09), and its cost was not measured. The kernel already measures a battery run's cost when the member opts in: `engine-review report-costs` reads each review agent's fresh and cached tokens, requests and time from the harness's transcripts (the kernel's `guideline:review-battery` § Costs; `decision:2026-12-07-guardrails-cost-is-measured-by-phase-from-the-session-transcript`). What is missing is that measurement for designs: it was not switched on or not run, and it cannot run where designs live. Category: gap.
+A design's review battery runs many model-run guards, and its cost on a design has not been measured. The kernel already measures a battery run's cost when the member opts in: `engine-review report-costs` reads each review agent's fresh and cached tokens, requests and time from the harness's transcripts (the kernel's `guideline:review-battery` § Costs; `decision:2026-12-07-guardrails-cost-is-measured-by-phase-from-the-session-transcript`). What is missing is that measurement for designs: it was not switched on or not run, and it cannot run where designs live. Category: gap.
 
 ## Why It Matters
 

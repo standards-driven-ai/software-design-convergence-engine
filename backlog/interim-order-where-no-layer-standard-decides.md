@@ -30,7 +30,7 @@ A stated order for the options of a layer that survive the filters, used only wh
 
 ## Context to Resume
 
-- **Where the rule lives:** on `main`, `guideline:stack-selection` § The Layered Evaluation, rules 3 to 5. Pull request #2 (branch `records/guidelines-to-patterns`), not merged when this item was written, moves the steps into {record_kind: pattern, record_uuid: 366b7e14-be76-4550-846b-78d7877a4d06, record_title: "Evaluating a Stack Layer by Layer"}, steps 3 to 5, and keeps the principle in `guideline:stack-selection` § The Layered Evaluation.
+- **Where the rule lives:** {record_kind: pattern, record_uuid: 366b7e14-be76-4550-846b-78d7877a4d06, record_title: "Evaluating a Stack Layer by Layer"}, steps 3 to 5; the principle stays in `guideline:stack-selection` § The Layered Evaluation. When this item was written, the steps were `guideline:stack-selection` § The Layered Evaluation, rules 3 to 5 (read at `a90e05c`).
 - **Why an interim order and not the layer standards:** it orders survivors by the inputs alone and holds no knowledge of a layer (no default, no conditions, no margins). It is a floor until a layer's standard is released, and stops applying to each layer as its standard arrives.
 - **Proposed interim order,** applied after the filters; the first key that separates two options decides:
   1. The group's standing choice for the layer, cited by its workspace Decision.

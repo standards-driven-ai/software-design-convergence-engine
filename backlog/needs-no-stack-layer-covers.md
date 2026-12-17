@@ -39,7 +39,7 @@ Layers for the needs every tested product had and no layer of `registry:stack-la
 
 ## Context to Resume
 
-- **Where the rules live:** the layers are `registry:stack-layers`; the rule that a need no layer covers is raised and never fitted elsewhere is `guideline:stack-selection` § The Layered Evaluation, rule 1 on `main`, and {record_kind: pattern, record_uuid: 366b7e14-be76-4550-846b-78d7877a4d06, record_title: "Evaluating a Stack Layer by Layer"} step 1 after pull request #2 (branch `records/guidelines-to-patterns`) merges. The stack's record is `pattern:technical-design-parts` § Shape, part 25, which lists one entry per layer of the registry.
+- **Where the rules live:** the layers are `registry:stack-layers`; the rule that a need no layer covers is raised and never fitted elsewhere is {record_kind: pattern, record_uuid: 366b7e14-be76-4550-846b-78d7877a4d06, record_title: "Evaluating a Stack Layer by Layer"} step 1 (when this item was written, `guideline:stack-selection` § The Layered Evaluation, rule 1, read at `a90e05c`). The stack's record is `pattern:technical-design-parts` § Shape, part 25, which lists one entry per layer of the registry.
 - **A layer is a slot of this engine's selection** (`registry:stack-layers`, opening sentence), so a new layer also needs its own layer standard in time; until then it falls under `backlog:interim-order-where-no-layer-standard-decides`.
 - **Proposed layers, each allowing "none",** in a place in the registry's order that lets pairing see what each constrains:
   - `region` within `provider`, or a region field on the provider line: where the product's data and processing are held. Hard to reverse.

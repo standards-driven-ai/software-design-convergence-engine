@@ -1,0 +1,20 @@
+# A review-battery run (guideline:review-battery § Run Log). Written by `engine-review new-run-log`; add each catch
+# (a finding that led to a change) before committing, then never edit it.
+run_log_uuid: 01a28108-cba0-7733-9d7b-3e518ec810a3
+ran_at: 2026-12-16T22:46:00Z
+branch: records/cite-records-not-pull-requests
+mode: agentic
+reviewed_head: 8cf87d9201f13a57cd1a4e752e4743fac73753ef
+lint:
+  findings:
+    DECISION_PRINCIPLES: 1
+guardrails:
+  # Backlog-only (ruling B5, kernel decision 2026-12-15-the-review-battery-is-never-cut-short-and-waits-at-its-third-run,
+  # unmerged): only these two guards run; every other guardrail is held. The pinned kernel cannot select this set.
+  ran:
+  - external-claims
+  - privacy-and-forbidden-names
+  not_applicable:
+  - hidden-choice
+catches:
+  - {by: external-claims, class: violation, note: "the description's cited search was not recursive; the recursive search is cited. Third run: not re-run; left for the steward"}
